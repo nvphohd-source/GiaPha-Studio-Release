@@ -1,10 +1,10 @@
-# 🏮 Gia Phả Studio — V1.3.5
+# 🏮 Gia Phả Studio — V1.3.6
 
 **Phần mềm số hóa, lưu giữ và xuất bản Gia Phả toàn diện dành cho các dòng họ Việt Nam**  
 *“Cây có cội, nước có nguồn” — 100% Offline • Bảo mật cục bộ • Miễn phí vĩnh viễn vì cộng đồng*
 
-![Phiên bản V1.3.5](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-V1.3.5-b45309?style=flat-square)
-![Ngày phát hành 13/12/2026](https://img.shields.io/badge/Ph%C3%A1t_h%C3%A0nh-13%2F12%2F2026-1e3a8a?style=flat-square)
+![Phiên bản V1.3.6](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-V1.3.6-b45309?style=flat-square)
+![Ngày phát hành 14/12/2026](https://img.shields.io/badge/Ph%C3%A1t_h%C3%A0nh-14%2F12%2F2026-1e3a8a?style=flat-square)
 ![Nền tảng Windows 10/11 64-bit](https://img.shields.io/badge/N%E1%BB%81n_t%E1%BA%A3ng-Windows_10%2F11_64--bit-0f766e?style=flat-square)
 ![Chế độ 100% Offline](https://img.shields.io/badge/V%E1%BA%ADn_h%C3%A0nh-100%25_Offline-15803d?style=flat-square)
 ![Miễn phí vì cộng đồng](https://img.shields.io/badge/Gi%E1%BA%A5y_ph%C3%A9p-Mi%E1%BB%85n_ph%C3%AD_v%C4%A9nh_vi%E1%BB%85n-9a3412?style=flat-square)
@@ -18,15 +18,16 @@ Trong mỗi dòng họ Việt Nam, cuốn gia phả không chỉ là danh sách 
 
 **Gia Phả Studio** được xây dựng với mong muốn mang đến một công cụ **chuyên sâu, chuẩn mực văn hóa Việt, dễ sử dụng ngay cả với người lớn tuổi**, chạy hoàn toàn độc lập trên máy tính cá nhân mà không phụ thuộc vào dịch vụ đám mây hay mất bất kỳ chi phí duy trì nào. Mọi dữ liệu thiêng liêng của dòng họ đều nằm trọn trong quyền làm chủ của chính dòng họ mình.
 
+👉 **Tải bản phát hành chính thức tại:** [**GitHub Releases — Gia Phả Studio V1.3.6**](https://github.com/nvphohd-source/GiaPha-Studio-Release/releases/latest)
 
 ---
 
-## ✨ Điểm Mới Nổi Bật (`V1.3.5` — `13/12/2026`)
+## ✨ Điểm Mới Ở V1.3.6 (`14/12/2026`)
 
-1. **Chuẩn hóa Sao lưu trọn gói `.ZIP` & Hộp thoại Khôi phục 2 Tab phân cấp rủi ro:** Gỡ bỏ hoàn toàn định dạng `.JSON` cũ, thống nhất thuật ngữ **"Sao lưu khẩn cấp"**, nâng cấp hộp thoại khôi phục 2 Tab (*Từ sao lưu khẩn cấp* & *Từ tệp .ZIP*) với cơ chế tiền kiểm và cảnh báo an toàn 3 cấp độ (*cùng dòng họ / cảnh báo lùi dữ liệu / khác dòng họ hoặc đụng tên CSDL tự động sao lưu bảo vệ trước khi chuyển*).
-2. **Hỗ trợ Địa danh mới sau `01/07/2025` (`(7*) Nay là`) & Phụ chú chống lặp:** Bổ sung trường địa danh mới tự động hiển thị trang trọng trên Trang bìa Phả ký / Tộc ước, bản in PDF và tùy chọn tự động chèn phụ chú `(nay là ...)` tối đa 1 lần duy nhất trong tiểu sử mỗi thành viên.
-3. **Tối ưu hóa dung lượng (~40 MB) & Tinh gọn trải nghiệm UX/UI:** Nén gọn gói đóng gói xuống dưới `80 MB` (giảm ~33,5% dung lượng so với trước mà vẫn tích hợp trọn vẹn dữ liệu và ảnh mẫu DEMO Offline), gom gọn thanh công cụ trên 1 hàng nút kèm chú giải trực quan, nâng cấp thẻ chuyển tab nổi 3D, tách bạch màu giao diện phiên hiện tại với cấu hình mặc định khi khởi động và bổ sung khung **Phiên bản Tri ân** trên hộp thoại Giới thiệu.
-4. **Gia cố bảo mật đa lớp & Kiểm định phát hành 5 Cổng:** Bảo vệ dữ liệu riêng tư bằng `AES-256-GCM`, che giấu khóa đối xứng trong bộ nhớ thực thi, khóa cứng chống dò mã và vượt qua trọn vẹn **5 Cổng kiểm định phát hành** cùng **19 giai đoạn kiểm thử tự động (`158/158` ca PASSED)**.
+1. **Sửa tận gốc các lỗi cứng P0 ở tầng Backend (Electron/SQLite), Auth State & Phả hệ:** Chặn tuyệt đối mọi nhánh tự động bung dữ liệu mẫu (`DÒNG HỌ LÊ TIẾN`) khi khởi động, khi `data/` trống hoặc ở chế độ *Khách xem* (chế độ Demo chỉ kích hoạt qua một cờ tường minh duy nhất khi bấm **`Dùng thử Demo`**; nếu `data/` đã có sẵn tệp `.db` gia phả hợp lệ kể cả tên riêng `GiaPha_*.db` sẽ mở thẳng CSDL đó); tự động cấp phát cổng nội bộ độc lập nếu cổng `3001` đang bận. Luồng **`Tạo CSDL mới`** tách bạch rõ **Tên người cấp quyền (`Username`)** với **Tên Quản trị** đăng nhập hệ thống (*viết liền không dấu, không khoảng trắng, cấm trùng Tên người cấp quyền hoặc Tên dòng họ*), khởi tạo CSDL trắng sạch (`0 thành viên`) và **tự động đăng nhập ngay phiên Quản trị**. Luồng **`Khôi phục Dữ liệu`** đóng sạch kết nối SQLite (`closeAndRelease`), cập nhật bắt buộc `activeDbPath` và **bật ngay hộp thoại Đăng nhập trên chính dữ liệu vừa khôi phục**.
+2. **Đồng nhất bảng màu Xanh trầm Hoàng gia & Viền vàng kim 3D xuyên suốt 3 bước thiết lập (gọn trong 1 khung hình):** Khóa cố định bảng màu xanh trầm hoàng gia viền vàng kim độ tương phản cao từ **Cửa sổ Chào mừng 3D** *(lời đề từ gọn đúng 1 dòng, 2 nút cân đối)* ➔ **Màn hình Bước 1/2** *(Xác thực & Đặt Tên Quản trị)* ➔ **Màn hình Bước 2/2** *(Khởi tạo CSDL Dòng họ mới, hiển thị tĩnh Tên Quản trị và ghi chú phục hồi sao lưu an toàn, chỉ chuyển sang 4 giao diện màu chính sau khi hoàn tất Bước 2/2)*; gồm 2 thẻ trực quan **`TẠO CSDL MỚI`** *(nút chính mặc định khi nhấn `Enter`)* và **`DÙNG THỬ DEMO`** *(tự động đọc chuẩn tài khoản `demo` & mã `ABCDE-ABCDE-ABCDE` từ mã nguồn)* cùng thanh nhắc gọn ở mép trên khi đang xem Demo.
+3. **Biểu mẫu Thành viên tinh gọn, Tự động Thủy tổ (`Chi = 0`, `Đời = 1`) & Khóa chặt Hôn nhân 2 chiều:** Khi thêm **Thủy tổ đầu tiên** (`0 thành viên`), tự chọn sẵn **`Chi = 0`** và **`Đời = 1`** để lưu ngay không báo lỗi; từ thành viên thứ 2 mặc định **`Chi = Tự động`** & **`Đời = Tự động`** kèm chốt chặn hướng dẫn rõ ràng nếu chưa chọn người thân liên kết; đưa dòng nhắc nguyên tắc nhập liệu gọn lên thanh tiêu đề modal; sắp xếp nhãn **`✓ Đã lưu <Tên thành viên> vào CSDL`** màu xanh lá tương phản cao trên 4 giao diện nằm gọn cùng 1 hàng ngang bên phải nút *Tải ảnh* & *Avatar*; khi chọn vai trò **Dâu**, sắp xếp gọn Hàng 1 (*Chọn Chồng* 1/2 chiều rộng ngang hàng *Tình trạng hôn nhân*) và Hàng 2 (*Thứ bậc hôn phối* & *Danh vị hôn phối* chia 2 cột cân đối). Khóa chặt ràng buộc hôn nhân **cả 2 chiều**, ẩn ứng viên và chặn tuyệt đối việc gán 1 người Dâu đang ở trạng thái hôn nhân *Bình thường* hoặc đang có chồng còn sống cho người chồng thứ hai (báo rõ tên người chồng hiện tại).
+4. **Thẻ Tab 3D `Khôi phục Dữ liệu`, Phân quyền 3 Cấp, Cập nhật 1 chạm thông minh & Đồng bộ tài liệu `V1.3.6`:** Trong **`Hệ thống → Cấu hình hệ thống → Khôi phục Dữ liệu`**, thiết kế 2 thẻ Tab 3D có chiều sâu nổi bật trên cả 4 giao diện màu: **Tab 1 (`1. Từ sao lưu khẩn cấp`)** chuyên biệt phục hồi từ `SaoLuu_GiaPha_AnToan` và **Tab 2 (`2. Từ tệp .ZIP`)** gom gọn **`SAO LƯU DỰ PHÒNG (ZIP FILE)`** (`Bắt đầu Sao lưu (Zip)`) cùng **`KHÔI PHỤC DỮ LIỆU TỪ FILE SAO LƯU (ZIP)`**; chuẩn hóa **`Quản Lý Tài Khoản & Phân Quyền 3 Cấp`** (*Tộc trưởng Cấp 1, Ban Biên tập Cấp 2, Thủ quỹ Cấp 3* kèm chế độ *Khách xem* không cần mật khẩu); kiểm tra ngầm phiên bản mới từ kho công khai `GiaPha-Studio-Release` (chu kỳ 12 giờ, im lặng 100% khi ngoại tuyến, bấm **`Đồng ý cập nhật`** tự tải & cài đúng gói `Setup`/`Portable`); đồng bộ toàn diện **Trợ giúp (`F1`)**, **`HUONG_DAN_CAI_DAT.txt`** và **`README.md`**.
 
 ---
 
@@ -34,18 +35,19 @@ Trong mỗi dòng họ Việt Nam, cuốn gia phả không chỉ là danh sách 
 
 Cả hai hình thức phân phối dưới đây đều đầy đủ 100% tính năng và dùng chung định dạng cơ sở dữ liệu:
 
-| Hình thức phân phối | Tệp phát hành (`.EXE`) | Dung lượng | Khuyên dùng cho | Mã kiểm tra `SHA-256` |
+| Hình thức phân phối | Tệp phát hành | Dung lượng | Khuyên dùng cho | Mã kiểm tra `SHA-256` |
 | :--- | :--- | :---: | :--- | :--- |
-| **Bản Cài đặt (Setup)** | `GPStudio Setup V1.3.5.EXE`<br>*(GitHub Assets: `GPStudio.Setup.V1.3.5.EXE`)* | **`79.87 MB`**<br>*(`83,747,873` bytes)* | Máy tính cá nhân / Nhà thờ họ dùng lâu dài (tạo lối tắt Desktop & Start Menu, tự cứu hộ dữ liệu khi gỡ, cập nhật ngầm 1 chạm) | `A2A9D9457846B3A300AF27E9A7F58F849EC7843EC9657C1E66411528D497C3F9` |
-| **Bản Di động (Portable)** | `GPStudio Portable V1.3.5.EXE`<br>*(GitHub Assets: `GPStudio.Portable.V1.3.5.EXE`)* | **`79.41 MB`**<br>*(`83,271,005` bytes)* | Chạy ngay không cần cài đặt, tiện đặt trong thư mục riêng hoặc chép thẳng vào USB mang đi họp họ (dữ liệu nằm gọn cạnh tệp `.EXE`) | `48C7A59BAC60128A14906E40BE8F4FC0DF0065BAA0A634CDEDB26216FAFB6A4E` |
+| **Bản Cài đặt (Setup)** | `GPStudio Setup V1.3.6.EXE`<br>*(GitHub Assets: `GPStudio.Setup.V1.3.6.EXE`)* | **`79.89 MB`**<br>*(`83,768,745` bytes)* | Máy tính cá nhân / Nhà thờ họ dùng lâu dài (tạo lối tắt Desktop & Start Menu, tự cứu hộ dữ liệu khi gỡ, cập nhật ngầm 1 chạm) | `18257E84B7A14204AD733A3CC3C41166EC3F4B0B4F11984ADD608F580CEED095` |
+| **Bản Di động (Portable)** | `GPStudio Portable V1.3.6.EXE`<br>*(GitHub Assets: `GPStudio.Portable.V1.3.6.EXE`)* | **`79.43 MB`**<br>*(`83,291,869` bytes)* | Chạy ngay không cần cài đặt, tiện đặt trong thư mục riêng hoặc chép thẳng vào USB mang đi họp họ (dữ liệu nằm gọn cạnh tệp `.EXE`) | `DF53656FFAD3B383C2729BE0C2704311D960368BAE8722CCBB60A9354BB292C9` |
+| **Tài liệu Hướng dẫn** | `HUONG_DAN_CAI_DAT.txt` | **`16.56 KB`**<br>*(`16,961` bytes)* | Hướng dẫn cài đặt mới, nâng cấp, chọn Cửa sổ Khởi đầu 3D, khôi phục dữ liệu 2 nguồn và cập nhật phiên bản mới | `5A1C220780DAEEC9C024F27BA8B533D5AC27D5ABDD01FE3B3FC67E664F81C738` |
 
 > **Kiểm tra nhanh mã toàn vẹn `SHA-256` trên Windows PowerShell:**
 >
->     Get-FileHash ".\GPStudio Setup V1.3.5.EXE" -Algorithm SHA256
->     Get-FileHash ".\GPStudio Portable V1.3.5.EXE" -Algorithm SHA256
+>     Get-FileHash ".\GPStudio Setup V1.3.6.EXE" -Algorithm SHA256
+>     Get-FileHash ".\GPStudio Portable V1.3.6.EXE" -Algorithm SHA256
 >     # (Nếu tải từ GitHub Assets tự đổi khoảng trắng thành dấu chấm):
->     Get-FileHash .\GPStudio.Setup.V1.3.5.EXE -Algorithm SHA256
->     Get-FileHash .\GPStudio.Portable.V1.3.5.EXE -Algorithm SHA256
+>     Get-FileHash .\GPStudio.Setup.V1.3.6.EXE -Algorithm SHA256
+>     Get-FileHash .\GPStudio.Portable.V1.3.6.EXE -Algorithm SHA256
 >
 > **Lưu ý khi mở lần đầu trên Windows:** Vì phần mềm được phát hành miễn phí phi thương mại cho cộng đồng (chưa gắn chứng chỉ ký số thương mại trả phí hàng năm), Windows SmartScreen có thể hiển thị bảng cảnh báo xanh *"Windows protected your PC"*. Quý vị chỉ cần bấm **More info (Thông tin thêm)** → **Run anyway (Vẫn chạy)** để cài đặt hoặc khởi động bình thường.
 >
@@ -89,23 +91,24 @@ Cả hai hình thức phân phối dưới đây đều đầy đủ 100% tính 
 
 ### 6. 🛡️ Vận Hành 100% Offline, An Toàn Dữ Liệu 2 Lớp, Bảo Mật `AES-256-GCM` & Trải Nghiệm Hiện Đại
 - **Tuyệt đối riêng tư & làm chủ hoàn toàn:** Không cần kết nối Internet (chỉ dùng mạng khi người dùng chủ động kiểm tra bản cập nhật), **0 máy chủ trung gian, 0 thu thập dữ liệu, 0 quảng cáo**. Tích hợp **Chế độ DEMO độc lập** (kèm trọn bộ tư liệu ảnh mẫu Offline) giúp người mới thoải mái tập thao tác mà không ảnh hưởng tới dữ liệu thật của dòng họ.
-- **Bảo mật & phân quyền bài bản:** Mã hóa các trường thông tin nhạy cảm (*CCCD, số điện thoại, email*) bằng chuẩn **`AES-256-GCM`**; hỗ trợ **Phân quyền 4 cấp** (*Khách xem, Quản trị Tối cao, Biên tập Gia phả, Thủ quỹ*), **Nhật ký Thao tác** và **Mã khôi phục khẩn cấp**.
+- **Bảo mật & phân quyền bài bản:** Mã hóa các trường thông tin nhạy cảm (*CCCD, số điện thoại, email*) bằng chuẩn **`AES-256-GCM`**; bà con mở phần mềm xem ngay ở chế độ **Khách xem** không cần mật khẩu, kết hợp **Quản lý Tài khoản & Phân quyền 3 Cấp** (*Tộc trưởng Cấp 1, Ban Biên tập Cấp 2, Thủ quỹ Cấp 3*), **Nhật ký Thao tác** và **Mã khôi phục khẩn cấp**.
 - **Bảo vệ Dữ liệu 2 Lớp (`SaoLuu_GiaPha_AnToan`):**
   - *Lớp 1 — Cứu hộ nóng khi gỡ cài đặt:* Trình gỡ tự động sao lưu toàn bộ CSDL và thư mục ảnh sang vùng an toàn ngoài thư mục cài đặt, tránh bị các phần mềm dọn rác bên thứ 3 xóa mất dữ liệu gia phả.
-  - *Lớp 2 — Sao lưu khẩn cấp (`AutoBackup`) xoay vòng 5 bản & Hộp thoại Khôi phục 2 Tab:* Tự động sao lưu dự phòng 5 bản gần nhất vào `Documents\SaoLuu_GiaPha_AnToan\AutoBackup\`. Khi cài lại máy hoặc dữ liệu bị xóa trắng, phần mềm tự phát hiện và bật hộp thoại khôi phục 2 Tab (*Từ sao lưu khẩn cấp* hoặc *Từ tệp .ZIP*) với cơ chế phân cấp rủi ro thông minh để lấy lại nguyên vẹn 100% gia phả, tài chính và kho ảnh.
+  - *Lớp 2 — Sao lưu khẩn cấp (`AutoBackup`) xoay vòng 5 bản & Trung tâm `Khôi phục Dữ liệu` 2 Tab:* Tự động sao lưu dự phòng 5 bản gần nhất vào `Documents\SaoLuu_GiaPha_AnToan\AutoBackup\`. Bất cứ khi nào cần phục hồi (từ CSDL mới trống, từ chế độ Demo hay từ CSDL đang mở), chỉ cần vào **`Hệ thống → Cấu hình hệ thống → Khôi phục Dữ liệu`** để chọn khôi phục từ *Sao lưu khẩn cấp* hoặc *Từ tệp .ZIP*, tự động đóng sạch kết nối cũ, cập nhật `activeDbPath` và chuyển ngay vào màn hình **Đăng nhập** trên chính dữ liệu vừa khôi phục.
 - **Thân thiện, dễ dùng cho mọi lứa tuổi:** Cung cấp **4 chế độ giao diện** (*Giấy dó cổ truyền, Sáng, Tối, Theo hệ thống*) tách bạch giữa màu giao diện phiên đang dùng và giao diện mặc định khi khởi động, **Trung tâm Cấu hình** thẻ 3D rõ nét kèm chú giải chi tiết và nhắc lưu tự động khi có thay đổi, **Sổ tay Hướng dẫn 12 chương theo ngữ cảnh (`F1`)** và cơ chế **Cập nhật 1 chạm** có hộp thông báo tiến trình tiếng Việt đồng bộ cho cả bản Setup và Portable.
 
 ---
 
-## 🧪 Chất lượng Kiểm định (`V1.3.5`)
+## 🧪 Chất lượng Kiểm định (`V1.3.6`)
 
-Trước khi phát hành chính thức, phiên bản **`V1.3.5`** đã vượt qua trọn vẹn **5/5 Cổng Kiểm toán Phát hành (`release:audit`)** cùng quy trình kiểm thử hồi quy tự động khép kín **19/19 giai đoạn (`158/158` ca kiểm thử — `100% PASSED`, `0 FAILED`)**, bao phủ toàn diện từ tương thích ngược CSDL cũ, stress-test phả hệ đa thế hệ, đổi lịch Âm–Dương 200 năm, tìm kiếm nhanh trên 1.500 thành viên, khiên bảo vệ quan hệ huyết thống, hạch toán tài chính, địa danh kép sau `01/07/2025`, khôi phục `.ZIP` đa CSDL (cùng họ & khác họ), mã hóa `AES-256-GCM` cho tới kiểm thử khởi chạy thực tế tệp đóng gói `Gia Pha Studio.exe` với `0` tiến trình treo.
+Trước khi phát hành chính thức, phiên bản **`V1.3.6`** đã vượt qua trọn vẹn **5/5 Cổng Kiểm toán Phát hành (`release:audit`)** cùng quy trình kiểm thử hồi quy tự động khép kín **19/19 giai đoạn (`162/162` ca kiểm thử — `100% PASSED`, `0 FAILED`)**, bao phủ toàn diện từ tương thích ngược CSDL cũ, stress-test phả hệ đa thế hệ, đổi lịch Âm–Dương 200 năm, tìm kiếm nhanh trên 1.500 thành viên, khiên bảo vệ quan hệ huyết thống & khóa hôn nhân 2 chiều, hạch toán tài chính, địa danh kép sau `01/07/2025`, khôi phục `.ZIP` đa CSDL (cùng họ & khác họ), cơ chế bảo vệ điều hướng CSDL trống & khởi tạo Thủy tổ, tách bạch Tên Quản trị khỏi Tên người cấp quyền, mã hóa `AES-256-GCM` cho tới kiểm thử khởi chạy thực tế tệp đóng gói `Gia Pha Studio.exe` với `0` tiến trình treo.
 
 ---
 
 ## 📜 Lịch sử các phiên bản (Tóm tắt)
 
-- **`V1.3.5` (`13/12/2026`):** Chuẩn hóa sao lưu trọn gói `.ZIP` đa CSDL (gỡ bỏ `.JSON`), thống nhất thuật ngữ *Sao lưu khẩn cấp* và hộp thoại Khôi phục 2 Tab phân cấp rủi ro 3 mức; bổ sung trường địa danh mới `(7*) Nay là` sau `01/07/2025` trên Trang bìa & phụ chú tiểu sử chống lặp; nén gọn bộ cài dưới `80 MB` (giảm ~33,5% dung lượng), tinh gọn thanh công cụ 1 hàng nút, thẻ tab 3D, tách bạch màu giao diện phiên hiện tại với cấu hình khởi động và bổ sung khung *Phiên bản Tri ân*; gia cố bảo mật runtime đa lớp và vượt qua 5 Cổng kiểm toán phát hành (`19` giai đoạn — `158/158` ca `PASSED`).
+- **`V1.3.6` (`14/12/2026`):** Sửa tận gốc các lỗi cứng P0 khởi động, tạo mới (tách bạch *Tên người cấp quyền* với *Tên Quản trị*, tự động đăng nhập Quản trị trên CSDL trắng `0 thành viên`), thêm Thủy tổ (`Chi = 0, Đời = 1`), khóa hôn nhân 2 chiều (chặn 1 Dâu lấy 2 chồng) và khôi phục dữ liệu (nhả khóa SQLite, cập nhật bắt buộc `activeDbPath`, bật ngay Đăng nhập trên dữ liệu vừa khôi phục); khóa đồng nhất bảng màu xanh trầm hoàng gia 3D xuyên suốt 3 bước thiết lập ban đầu vừa khít 1 khung hình; tinh gọn biểu mẫu Thành viên (nhãn `✓ Đã lưu <Tên> vào CSDL` cùng 1 hàng ngang khung Avatar, bố cục Hôn phối 2 hàng cân đối cho vai trò Dâu); nâng cấp thẻ Tab 3D trên 4 giao diện màu (Tab 1 *Sao lưu khẩn cấp*, Tab 2 *Sao lưu dự phòng & Khôi phục ZIP*), chuẩn hóa *Quản lý Tài khoản & Phân quyền 3 Cấp*; bổ sung kiểm tra & cài đặt cập nhật tự động thông minh 1 chạm từ kho `GiaPha-Studio-Release` và đồng bộ Sổ tay `F1` (`162/162` ca `PASSED`).
+- **`V1.3.5` (`13/12/2026`):** Chuẩn hóa sao lưu trọn gói `.ZIP` đa CSDL (gỡ bỏ `.JSON`), thống nhất thuật ngữ *Sao lưu khẩn cấp* và hộp thoại Khôi phục 2 Tab phân cấp rủi ro 3 mức; bổ sung trường địa danh mới `(7*) Nay là` sau `01/07/2025` trên Trang bìa & phụ chú tiểu sử chống lặp; nén gọn bộ cài dưới `80 MB` (giảm ~33,5% dung lượng), tinh gọn thanh công cụ 1 hàng nút, thẻ tab 3D, tách bạch màu giao diện phiên hiện tại với cấu hình khởi động và bổ sung khung *Phiên bản Tri ân*; gia cố bảo mật runtime đa lớp (`159/159` ca `PASSED`).
 - **`V1.3.0` (`11/12/2026`):** Tối ưu Trung tâm Cấu hình Hệ thống (rút gọn bố cục kèm chú giải `?`, tự nhắc lưu khi có thay đổi); thống nhất hộp thông báo tiến trình cập nhật tiếng Việt cho cả Setup & Portable kèm lá chắn vị trí chạy Portable; hoàn thiện trải nghiệm Lịch Vạn Niên – xuất PDF chuẩn dấu tiếng Việt, Sổ tay `F1` và danh mục tài liệu tham khảo trong *Giới thiệu (About)*.
 - **`V1.2.17` (`10/12/2026`):** Bổ sung khiên bảo vệ cấu trúc Phả hệ đa tầng, hộp thoại *Thêm quan hệ 4 thẻ* và nhóm kiểm toán lỗi quan hệ; chuẩn hóa *Danh vị hôn phối* trong Tiểu sử & Phả ký; trang bị cơ chế bảo vệ dữ liệu 2 lớp `SaoLuu_GiaPha_AnToan` kèm *Khôi phục 1 chạm*.
 - **`V1.2.16` (`10/12/2026`):** Việt hóa trọn vẹn trình cài đặt Windows kèm cập nhật ngầm 1 chạm; đồng bộ tự động 2 chiều giữa *Suất đinh* và *Quỹ Dòng họ*; hỗ trợ chuẩn ngày giỗ 30 tháng thiếu và tháng nhuận.
@@ -124,18 +127,11 @@ Dù đã được rà soát, nắn nót và kiểm thử kỹ lưỡng qua nhi�
 - 🐞 **Phát hiện & báo lỗi (Fix lỗi):** Nếu gặp bất kỳ trục trặc nào khi nhập liệu, hiển thị phả đồ, in ấn PDF, tính toán lịch hay cài đặt trên máy tính của mình, xin đừng ngần ngại phản hồi ngay để tác giả kịp thời kiểm tra và khắc phục ở các bản cập nhật tiếp theo.
 - 💡 **Đóng góp ý kiến hoàn thiện:** Mọi đề xuất về phong tục vùng miền, câu chữ biên soạn tiểu sử – phả ký hay tính năng hữu ích cho công việc dòng họ đều luôn được trân trọng lắng nghe.
 
-📬 **Gửi báo lỗi & góp ý trực tiếp tại:** https://github.com/nvphohd-source/GiaPha-Studio-Release/issues
+📬 **Gửi báo lỗi & góp ý trực tiếp tại:** [**GitHub Issues — Gia Phả Studio**](https://github.com/nvphohd-source/GiaPha-Studio-Release/issues)
 *(Khi gửi báo lỗi, nếu tiện quý vị vui lòng ghi kèm **Phiên bản đang dùng**, **các bước thao tác dẫn tới lỗi** và **ảnh chụp màn hình** để tác giả tái hiện và sửa lỗi nhanh nhất!)*
 
 ---
-**Tác giả phát triển:** Nguyễn Văn Phơ
-- **Trang chủ dự án:** https://github.com/nvphohd-source/GiaPha-Studio-Release
-- **Liên hệ trực tiếp :** `Email: nvphohd@gmail.com hoặc SĐT/Zalo 0976.913.318`
-- **Tiếp nhận báo lỗi & góp ý tính năng:**
-  - Gửi yêu cầu trực tiếp tại mục **Issues** của dự án: https://github.com/nvphohd-source/GiaPha-Studio-Release/issues
-  - Khi phản hồi lỗi, vui lòng đính kèm **mô tả bước thao tác**, **ảnh chụp màn hình** và tệp nhật ký **`app-runtime.log`** *(nếu có)* để tác giả hỗ trợ nhanh nhất.
-    
+
+### ❤️ Tác giả & Giấy phép
+- **Tác giả:** Nguyễn Văn Phơ — Nhóm phần mềm PT&T
 - **Giấy phép:** Phát hành miễn phí vĩnh viễn phục vụ cộng đồng các dòng họ Việt Nam (`MIT License`).
-
-
-
