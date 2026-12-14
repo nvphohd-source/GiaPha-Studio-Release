@@ -36,8 +36,8 @@ Cả hai hình thức phân phối dưới đây đều đầy đủ 100% tính 
 
 | Hình thức phân phối | Tệp phát hành (`.EXE`) | Dung lượng | Khuyên dùng cho | Mã kiểm tra `SHA-256` |
 | :--- | :--- | :---: | :--- | :--- |
-| **Bản Cài đặt (Setup)** | `GPStudio Setup V1.3.5.EXE`<br>*(GitHub Assets: `GPStudio.Setup.V1.3.5.EXE`)* | **`79.87 MB`**<br>*(`83,747,873` bytes)* | Máy tính cá nhân / Nhà thờ họ dùng lâu dài (tạo lối tắt Desktop & Start Menu, tự cứu hộ dữ liệu khi gỡ, cập nhật ngầm 1 chạm) | `950506DC998D337D2A0A8C1C6E29C93B1DECB88700F01E13DE11FE8DDFFCD3D1` |
-| **Bản Di động (Portable)** | `GPStudio Portable V1.3.5.EXE`<br>*(GitHub Assets: `GPStudio.Portable.V1.3.5.EXE`)* | **`79.41 MB`**<br>*(`83,271,005` bytes)* | Chạy ngay không cần cài đặt, tiện đặt trong thư mục riêng hoặc chép thẳng vào USB mang đi họp họ (dữ liệu nằm gọn cạnh tệp `.EXE`) | `E20602AF4D2CB629C88FC7816ED3740822A0B09961C6C7F51E84392B73E4FF7E` |
+| **Bản Cài đặt (Setup)** | `GPStudio Setup V1.3.5.EXE`<br>*(GitHub Assets: `GPStudio.Setup.V1.3.5.EXE`)* | **`79.87 MB`**<br>*(`83,747,873` bytes)* | Máy tính cá nhân / Nhà thờ họ dùng lâu dài (tạo lối tắt Desktop & Start Menu, tự cứu hộ dữ liệu khi gỡ, cập nhật ngầm 1 chạm) | `A2A9D9457846B3A300AF27E9A7F58F849EC7843EC9657C1E66411528D497C3F9` |
+| **Bản Di động (Portable)** | `GPStudio Portable V1.3.5.EXE`<br>*(GitHub Assets: `GPStudio.Portable.V1.3.5.EXE`)* | **`79.41 MB`**<br>*(`83,271,005` bytes)* | Chạy ngay không cần cài đặt, tiện đặt trong thư mục riêng hoặc chép thẳng vào USB mang đi họp họ (dữ liệu nằm gọn cạnh tệp `.EXE`) | `48C7A59BAC60128A14906E40BE8F4FC0DF0065BAA0A634CDEDB26216FAFB6A4E` |
 
 > **Kiểm tra nhanh mã toàn vẹn `SHA-256` trên Windows PowerShell:**
 >
