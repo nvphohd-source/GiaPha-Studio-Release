@@ -1,0 +1,399 @@
+================================================================================
+              GIA PHẢ STUDIO (GPStudio V1.4.1) - PHẦN MỀM QUẢN LÝ DÒNG HỌ
+            HƯỚNG DẪN CÀI ĐẶT, KHỞI ĐẦU, KHÔI PHỤC & CẬP NHẬT PHIÊN BẢN MỚI
+================================================================================
+
+LỜI NGỎ TỪ TÁC GIẢ
+--------------------------------------------------------------------------------
+Kính chào các bác, các anh chị và quý dòng họ,
+
+"Gia Phả Studio V1.4.1" (phát hành ngày 20/12/2026) là phần mềm quản lý gia phả
+điện tử toàn diện dành cho máy tính Windows (10 / 11 - 64-bit), tích hợp đầy đủ
+các nghiệp vụ: quản lý phả hệ đa thế hệ, vẽ 4 chế độ phả đồ Vector in sách và
+treo Từ đường, tự động biên soạn tiểu sử - phả ký - tộc ước, quản lý tài chính -
+suất đinh, 6 phân hệ phụ khảo dòng họ, tra cứu danh xưng 3 miền (Bắc - Trung -
+Nam), lịch vạn niên và tra cứu lý số - tử vi ngoại tuyến.
+
+Phần mềm được xây dựng với tâm huyết gìn giữ cội nguồn và chia sẻ MIỄN PHÍ
+HOÀN TOÀN cho cộng đồng — không kinh doanh, không quảng cáo, không thu phí
+dưới mọi hình thức.
+
+Cam kết về an toàn & quyền riêng tư:
+  * Chạy 100% NGOẠI TUYẾN (Offline) ngay trên máy tính cá nhân của quý vị.
+  * Toàn bộ dữ liệu gia phả, ảnh chân dung, sổ sách tài chính đều lưu cục bộ
+    trên ổ cứng của quý vị, KHÔNG gửi lên máy chủ bên ngoài, KHÔNG thu thập
+    thông tin cá nhân và KHÔNG chứa mã độc.
+
+
+================================================================================
+ĐIỂM MỚI Ở PHIÊN BẢN V1.4.1 (20/12/2026)
+================================================================================
+1. Fix lỗi in ấn 2 mặt & chân trang:
+   - Chuẩn A4 tuyệt đối trên mọi đường xuất PDF & Word (.docx), sửa lề đóng gáy
+     đối xứng trang chẵn-lẻ theo đúng số trang vật lý 1-based, gắn dấu neo
+     #BDBDBD góc dưới trái vùng in an toàn trên các trang trắng lót bìa / Mục
+     lục lẻ chống bỏ qua trang trắng (Skip Blank Page) trên Canon LBP2900.
+   - Nâng chân trang vào vùng an toàn (>= 13.5mm PDF / 11.5-12mm .docx), cỡ chữ
+     9pt / số trang 11pt đậm 1 dòng.
+   - Tự động khóa nút in trực tiếp trên Ấn phẩm 5, Phả Đồ Vector, Phả ký và
+     Tộc ước khi chọn "In 2 mặt đối xứng" (khuyên dùng Xuất PDF / Word .docx).
+   - Bổ sung hộp thoại nổi khóa màn hình ExportProgressOverlay (biểu tượng ⏳
+     tĩnh) khi xuất PDF / Word tại Ấn phẩm 5 và xuất PDF Vector tại Phả Đồ
+     Vector.
+   - Gom cụm nút "Tiểu sử & Ghi chú dòng họ" (H6) về đúng 1 hàng ngang kèm
+     nhãn mới ("Tạo lại", "Chuẩn hóa") và tooltip tiếng Việt đầy đủ.
+   - Bổ sung mục "Hướng dẫn In 2 Mặt Chuẩn Mực (Khuyên dùng)" trong Sổ tay F1.
+
+2. Thống nhất 1 Form Mẫu Hồ Sơ Thành Viên (PDF, .docx & In cá nhân từ View Thành viên):
+   - Bỏ tiêu đề dòng họ & địa chỉ lặp trên đầu từng hồ sơ (chỉ giữ trên Trang
+     Bìa), thống nhất duy nhất dòng "HỒ SƠ PHẢ HỆ THÀNH VIÊN".
+   - Khung đầu tiên 3 tầng cố định khóa chặt tọa độ (không nhảy cột, đổi
+     "Thứ bậc: —" thành "Vai vế:" cho Dâu/Rể, sửa lỗi hiển thị sai Thứ bậc khi
+     in cá nhân).
+   - Mục IV sắp đúng thứ tự: Tóm tắt thân thế -> "Danh hiệu:" (ẩn nếu trống)
+     -> "Quá trình công tác:" (tách từng mốc 1 dòng, ẩn nếu trống).
+
+3. Nâng cấp toàn diện CSDL mẫu Demo Dòng họ Lê Tiến:
+   - Thêm +40 thành viên đúng logic phả hệ & niên đại lịch sử (tổng 207 thành
+     viên), bổ sung 2 Bà mẹ VNAH (1 Mẹ sinh 1928 còn sống 98 tuổi & 1 Mẹ đã
+     mất), 2 Liệt sĩ mới, 1 Anh hùng LLVTND chống Mỹ, 1 Anh hùng Lao động,
+     2 NGND, 2 NSND, 40 quân nhân (10 chống Pháp, 20 chống Mỹ, 10 giai đoạn
+     sau), 5 Thương binh, 10 người nhiễm Chất độc da cam (1961-1971) và 3-4 mốc
+     quá trình công tác.
+   - Mở khóa 100% "Cố định tiểu sử" và tái tạo trọn bộ Tiểu sử - Phả ký - Tộc
+     ước.
+
+
+================================================================================
+ĐIỂM MỚI NỔI BẬT Ở PHIÊN BẢN V1.4.0 (18/12/2026)
+================================================================================
+1. Soát Địa danh Thông minh, Quản lý "Từ điển đã nhớ" & Chuẩn hóa Ngôn ngữ:
+   - Nạp toàn bộ tên dòng họ, địa danh cũ và địa danh mới ("Nay là...") trong
+     Cấu hình chung vào danh sách bảo vệ tối cao (ProtectedCanonicalPlaces),
+     cấm tuyệt đối gợi ý đổi chéo giữa 2 địa danh tiếng Việt hợp lệ khác âm gốc
+     (như Xã Đại Sơn vs Xã Tái Sơn, An Sơn vs Tân Sơn); mặc định không tích sẵn
+     gợi ý Tầng 2, đổi tiêu đề sang "Xem trước so sánh từng từ", lưu từ đã nhớ
+     trực tiếp vào tệp .db của dòng họ kèm ngăn "Từ điển đã nhớ (N từ)" cho phép
+     bấm (x) gỡ bỏ ngay nếu lỡ tay bấm nhầm.
+   - Thống nhất hoàn toàn thuật ngữ "thành viên" trên Phả ký, Tộc ước, mẫu in
+     và Sổ tay F1; chuẩn hóa mốc Hưởng thọ (>= 60 tuổi) vs Hưởng dương (< 60
+     tuổi), văn phong Hồi tổ 2 chiều và nhận diện đủ 11 Danh hiệu Nhà nước.
+
+2. Đồng bộ Xuất Microsoft Word (.docx 100% Offline) Chuẩn Khuôn PDF & Xóa .txt Ngoài Prompt AI:
+   - Phủ nút "Xuất Word (.docx)" chuẩn OOXML 100% Offline (không cần cài sẵn
+     MS Word, chống lỗi đuôi kép .docx.docx) trên các sách Gia phả (Phả ký, Tộc
+     ước, Ấn phẩm 5: Hồ Sơ Phả Hệ Chi Tiết, Danh sách Thành viên 7 cột), Phụ
+     khảo, Danh sách Mừng thọ, 4 Báo cáo Quỹ Khuyến học - Quỹ Dòng họ - Suất
+     đinh - Thống kê Gia tộc, Sổ tay F1 và toàn bộ 8 phân hệ Lý số (riêng Phả
+     đồ Vector chuyên dùng In trực tiếp / Xuất PDF Vector sắc nét, bỏ xuất .docx).
+   - Khóa cứng khung viền kép trang bìa .docx nằm trọn 100% trên đúng 1 trang A4
+     (HeightRule.EXACT + cantSplit, tuyệt đối không rớt đáy khung sang trang 2;
+     bìa Ấn phẩm 5 .docx bỏ chữ "Nguyên quán:" và tên dòng họ nhỏ hơn tiêu đề
+     chính đúng 2pt); dựng trực tiếp cấu trúc OOXML khớp khuôn PDF cho 4 báo cáo
+     Tài chính & Thống kê, khóa chặt độ rộng mọi bảng gọn 100% trong vùng in A4
+     (computeSafeTableColumnWidths chống tràn lề phải; tinh chỉnh cột STT/Chi &
+     căn giữa tiêu đề + số liệu các bảng Phụ lục Thống kê Phả ký .docx), khử lặp
+     tiêu đề chương, đồng bộ IN HOA tiêu đề Chương I..X của Tộc ước, khung ảnh
+     cố định (32mm / 22mm) cắt tỷ lệ 3:4 ưu tiên khuôn mặt (0 mảng đen #000000)
+     và nhúng Bàn Lá số Tử vi 12 cung sắc nét.
+   - Gỡ bỏ hoàn toàn nút xuất .txt trên các màn hình báo cáo/Lý số (giữ nguyên
+     100% xuất .txt đối với các Prompt AI).
+
+3. Cấu hình Đối tượng Suất đinh & Mừng thọ Độc lập + Hiển thị Trọn tên 7 Cụ:
+   - Chuyển khối "Đối tượng áp dụng đóng Suất đinh" về đặt tập trung tại thẻ
+     "Cấu hình chung" (bổ sung tùy chọn "Ngoại tộc" ngầm định BẬT; tương thích
+     tự động với mọi tệp CSDL cũ).
+   - Bổ sung khối độc lập "Quy định Đối tượng Mừng thọ / Chúc thọ" tại "Cấu hình
+     chung" (hoàn toàn không phụ thuộc vào Suất đinh) gồm 3 nhóm mặc định BẬT:
+     Nội tộc (Nam/Dâu), Ngoại tộc (Nam/Dâu hoặc Nữ/Rể nhánh mở) và Con nuôi
+     (Nam/Dâu), bao gồm dâu góa ở vậy thờ chồng; danh sách mừng thọ năm tới tự
+     động hiển thị từ 01/04 và giữ đến hết ngày 31/03 năm đó (tuổi tròn năm sinh).
+   - Khắc phục triệt để lỗi cắt cụt họ tên ("...") trên khung "Tôn vinh các cụ
+     cao niên trong họ" ở cả 3 chế độ 3 / 5 / 7 cụ (chế độ 7 cụ cân đối 2 dòng
+     hiển thị đầy đủ 100% Họ - Đệm - Tên trên cả 4 giao diện màu).
+
+4. Quy tắc Đóng sách Chuẩn Xuất Bản 2 Mặt (Bìa + Mục lục La Mã i, ii…) & Chân trang 1 Dòng:
+   - Thống nhất chân trang 1 dòng duy nhất trên 100% bản in, PDF và Word (.docx)
+     (trừ Trang bìa và các trang trắng lót mặt sau): cận trái "Tạo bởi Gia Phả
+     Studio V1.4.1" (7,5pt xám đậm), cận phải "<Tiêu đề chuẩn>  |  Trang <X>"
+     (tiêu đề 7,5pt, riêng số trang <X> cỡ 9pt in đậm — số La Mã thường i, ii…
+     cho khối Mục lục và số Ả Rập 1, 2… cho Nội dung chính, kẻ ngang mảnh phía
+     trên, chống xuống 2 dòng).
+   - Quy tắc đóng sách 2 mặt bắt buộc cho mọi ấn phẩm có Trang bìa + Mục lục
+     (Phả ký, Tộc ước, Ấn phẩm 5: In chi tiết Hồ Sơ Phả Hệ, Sổ tay F1) ở chế độ
+     "In 2 mặt đối xứng":
+     + Trang vật lý 1 (Tờ 1 mặt trước): Trang bìa (gáy trái 35mm, 0 số, 0 footer).
+     + Trang vật lý 2 (Tờ 1 mặt sau): 1 trang trắng vật lý hoàn toàn trống lót
+       sau bìa (trắng tinh 100% khi in / PDF / .docx).
+     + Khối Mục lục (từ Trang vật lý 3): đánh số La Mã thường (i, ii, iii…).
+     + Chống dính mặt sau Mục lục: tự động đo số trang thực tế M của khối Mục
+       lục; nếu M lẻ (1, 3, 5…) -> tự chèn 1 trang trắng hoàn toàn trống sau
+       Mục lục; nếu M chẵn (2, 4…) -> không chèn (trên .docx dựng chuẩn 3 Section
+       OOXML: Section 1 Bìa + trang trắng 2 -> Section 2 NEXT_PAGE + lowerRoman
+       -> Section 3 ODD_PAGE + decimal start=1 + mirrorMargins).
+     + Khối Nội dung chính: luôn mở ở trang vật lý LẺ (gáy đóng bên trái 35mm),
+       bắt đầu đánh số "Trang 1, 2, 3…" khớp 100% số trang trong Mục lục.
+     + Mẹo in lẻ/chẵn thủ công trên máy in 1 mặt: nếu tổng số trang vật lý của
+       PDF là số lẻ thì sau lượt in trang lẻ, rút tờ cuối cùng ra trước khi lật
+       xấp giấy nạp in lượt trang chẵn.
+     + Chế độ "In 1 mặt": không chèn trang trắng sau bìa và không chèn trang
+       trắng sau Mục lục để tiết kiệm giấy (vẫn giữ Mục lục i, ii… & Nội dung Trang 1).
+   - Bìa Phả ký ("PHẢ KÝ" 1 dòng) và Tộc ước ("TỘC ƯỚC" 1 dòng) to đậm trang
+     trọng, tự động tính cỡ chữ tên dòng họ theo độ dài tên; khung viền kép bìa
+     .docx khóa gọn 100% trên đúng 1 trang A4.
+
+5. Ngầm định 9 Loại Ấn phẩm, Phả Đồ Vector (A4 Ngang Gáy Cạnh Trên) & Danh Sách 7 Cột:
+   - Phả Đồ Vector (chỉ In trực tiếp / Xuất PDF Vector sắc nét; ngầm định tối ưu
+     Phương án A - A4 ngang - In 1 mặt - Lề 35mm - Gáy cạnh trên - Họ tên + Năm
+     để đóng ghép thuận tiện vào quyển sách A4 dọc): nhãn tra cứu "Phả đồ • TỜ X / N"
+     cỡ 12,8pt in đậm, Tờ Mục lục Sơ đồ Nhánh-Chi khớp chỉ dẫn 2 chiều "▼ Xem
+     tiếp Tờ X" / "▲ Tiếp nối từ Tờ Y", thước cột "Đời X" và khóa cỡ chữ >= 8,0pt.
+   - Danh Sách Thành Viên 7 cột (ngầm định A4 dọc - In 2 mặt đối xứng - Lề 35mm):
+     phông Times New Roman 10,5pt, gom hộ vợ chồng chống cắt trang, dải "ĐỜI THỨ
+     X (N thành viên)" và cột Trích yếu 3 tầng.
+   - Báo cáo Thống kê Gia tộc, Báo cáo Suất đinh Năm, Quỹ Dòng họ và Quỹ Khuyến
+     học: đồng bộ ngầm định A4 dọc - In 2 mặt đối xứng - Lề 25mm.
+
+6. Đổi tên "Ấn phẩm 5: In chi tiết Hồ Sơ Phả Hệ", Nút "Thoát" & Cẩm nang In ấn F1:
+   - Đổi tên thành "Ấn phẩm 5: In chi tiết Hồ Sơ Phả Hệ" (nút chọn chế độ "Hồ Sơ
+     chi tiết", bỏ hoàn toàn chữ "Sách", tiêu đề bìa "HỒ SƠ PHẢ HỆ CHI TIẾT",
+     ngầm định Toàn họ - Theo chi phái (Vợ chồng liền kề) - 1 hồ sơ trang trọng -
+     A4 dọc - In 2 mặt đối xứng - Lề 35mm), hỗ trợ song song chế độ "2 hồ sơ gọn
+     / trang A4" tiết kiệm ~50% số trang, kèm Mục lục, Chỉ mục Tra cứu ABC và
+     công tắc Ẩn / Che mờ CCCD & SĐT.
+   - Đồng bộ nút "Thoát" nổi bật trên mọi hộp thoại xem trước in ấn và cập nhật
+     Chương 13 "Hướng dẫn Chi tiết In ấn & Đóng sách Gia phả" trong Sổ tay F1
+     (bảng cấu hình ngầm định 9 ấn phẩm, quy tắc đóng sách 2 mặt Bìa + Mục lục La
+     Mã i, ii… + mẹo in lẻ/chẵn thủ công, Phả đồ A4 ngang Gáy cạnh trên, in PDF
+     tỷ lệ 100% Actual Size và cập nhật Mục lục Word bằng Ctrl+A -> F9).
+
+7. Đại tu Lá Số Tử Vi Nam Phái 114 Sao & Khung "Thời gian mất" 2 Chiều Âm Trạch:
+   - Đồng bộ khung nhập "Người ngoài (Nhập tay)" 1 hàng gọn trên Tử Vi, Tứ Trụ,
+     Thần Số Học, Dương Trạch; riêng tại Tab 2 Phong Thủy Âm Trạch & Hậu Sự làm
+     gọn trên đủ 4 giao diện UI: bỏ ô Giờ sinh, bắt buộc nhập Năm sinh (*), và
+     gom gọn khối "Thời gian mất" tự động quy đổi tức thì 2 chiều Dương lịch (*)
+     <-> Âm lịch (*, chuẩn UTC+7 kèm ô tích Nhuận thông minh) cùng ô Giờ mất (*)
+     hiển thị kèm nhãn Địa Chi giờ tương ứng.
+   - An chuẩn 114 sao gốc, Chủ Mệnh - Chủ Thân, 3 lớp Tứ Hóa (Gốc / Đại Vận /
+     Lưu Niên), 23 sao Lưu Niên và Lưu Nguyệt 12 tháng Âm lịch; chấm điểm từng
+     cung 5 mức rõ ràng kèm căn cứ sao, nhận diện 18+ cách cục, 6 kho JSON luận
+     giải có điều kiện (0 câu trùng lặp), tách riêng mục Hạn dân gian tham khảo
+     và nâng cấp Thiên Bàn + bản in PDF / Word (.docx) chuyên sâu.
+
+
+================================================================================
+PHẦN 1: PHÂN BIỆT 2 BỘ TẢI VỀ (BẢN CÀI ĐẶT SETUP & BẢN CHẠY NGAY PORTABLE)
+================================================================================
+Khi tải phần mềm Gia Phả Studio V1.4.1 từ trang phát hành chính thức, quý vị
+có thể chọn một trong hai bộ tệp sau (tính năng và định dạng dữ liệu giống hệt
+nhau 100%):
+
+1. Bản Cài đặt (GPStudio Setup V1.4.1.EXE):
+   - Cài đặt cố định vào máy tính Windows (mặc định khuyên dùng ổ D:\GIAPHA),
+     tự động tạo biểu tượng lối tắt ngoài màn hình Desktop và trong Start Menu.
+   - Phù hợp khi sử dụng lâu dài trên máy tính cá nhân hoặc máy tính đặt tại
+     Nhà thờ họ.
+
+2. Bản Chạy ngay không cần cài (GPStudio Portable V1.4.1.EXE):
+   - Không cần cài đặt vào hệ thống Windows; chỉ cần đặt trong một thư mục
+     riêng trên ổ đĩa (VD: D:\GiaPhaStudio\) hoặc chép vào USB mang đi họp họ.
+   - Toàn bộ cơ sở dữ liệu ("data\"), ảnh tư liệu ("uploads\") và gói sao lưu
+     ("backups\") tự động lưu gọn ngay cạnh tệp chạy; đồng thời được bảo vệ
+     tự động thêm một lớp tại thư mục sao lưu khẩn cấp
+     "Documents\SaoLuu_GiaPha_AnToan\".
+
+3. Kiểm tra toàn vẹn SHA-256 chính thức (V1.4.1 - 20/12/2026):
+   - Toàn bộ dung lượng và mã băm SHA-256 chính thức của 2 bộ cài .EXE và gói mã
+     nguồn dự phòng GiaPhaStudio_V1.4.1_Source*.zip được công bố trong tệp
+     "SHA256SUMS_V1.4.1.txt" và trang GitHub Releases chính thức.
+   * Kiểm tra nhanh trên Windows PowerShell:
+     Get-FileHash ".\GPStudio Setup V1.4.1.EXE" -Algorithm SHA256
+     Get-FileHash ".\GPStudio Portable V1.4.1.EXE" -Algorithm SHA256
+
+
+================================================================================
+PHẦN 2: HƯỚNG DẪN CÀI ĐẶT MỚI & XỬ LÝ CẢNH BÁO WINDOWS SMARTSCREEN LẦN ĐẦU
+================================================================================
+
+BƯỚC 1: GIẢI NÉN GỌN GÀNG TRƯỚC KHI CHẠY (NẾU NHẬN QUA ZALO / TỆP NÉN)
+--------------------------------------------------------------------------------
+* Nếu quý vị tải về tệp nén (.zip / .rar) hoặc nhận tệp qua Zalo:
+  1. Nhấp chuột phải vào tệp nén -> chọn "Extract All..." (Giải nén).
+  2. Chép tệp ứng dụng (.EXE) ra một thư mục ngắn, dễ tìm trên ổ dữ liệu như
+     D:\GiaPhaStudio\ (tránh chạy trực tiếp bên trong tệp nén, thư mục hệ thống
+     C:\Windows, C:\Program Files hoặc để lâu dài trong thư mục Downloads).
+
+BƯỚC 2: GỠ KHÓA NGUỒN GỐC TỆP (UNBLOCK - NẾU CÓ)
+--------------------------------------------------------------------------------
+  1. Nhấp chuột phải vào tệp ứng dụng (.EXE) vừa tải về -> chọn "Properties".
+  2. Ở thẻ "General", nhìn xuống góc dưới cùng: nếu thấy ô "Unblock" (Mở khóa)
+     thì tích chọn -> bấm "Apply" -> "OK".
+
+BƯỚC 3: VƯỢT QUA MÀN HÌNH XANH WINDOWS SMARTSCREEN
+--------------------------------------------------------------------------------
+  Vì Gia Phả Studio là phần mềm miễn phí phi lợi nhuận (không gắn chứng chỉ chữ
+  ký số thương mại trả phí hàng năm), lần đầu mở trên máy mới Windows có thể
+  hiện bảng xanh "Windows protected your PC". Đây KHÔNG phải là virus!
+  1. Nhấp đúp chuột trái vào tệp ứng dụng (.EXE) để mở.
+  2. Bấm vào dòng chữ nhỏ "More info" (Thông tin thêm) ở giữa bảng xanh.
+  3. Bấm nút "Run anyway" (Vẫn chạy) ở góc dưới bên phải.
+  * Ghi chú riêng trên một số máy Windows 11 mới bật "Smart App Control": Nếu
+    hộp thoại không hiện nút "Run anyway", mở Windows Security -> App & browser
+    control -> Smart App Control settings để kiểm tra (lưu ý trên Windows 11
+    khi chuyển Smart App Control sang Off sẽ không bật lại được nếu không đặt
+    lại Windows; Windows Defender vẫn bảo vệ chống virus bình thường).
+
+BƯỚC 4: HOÀN TẤT CÀI ĐẶT MỚI HOẶC NÂNG CẤP TỪ BẢN CŨ
+--------------------------------------------------------------------------------
+* Cài đặt mới lần đầu:
+  - Với bản Setup: Giữ nguyên đường dẫn mặc định D:\GIAPHA (tránh ổ C:\ để khi
+    cài lại Windows không ảnh hưởng dữ liệu) -> bấm Next -> Install -> Finish.
+  - Với bản Portable: Đặt "GPStudio Portable V1.4.1.EXE" trong thư mục riêng
+    (VD: D:\GiaPhaStudio\) và nhấp đúp mở lên dùng ngay.
+
+* Nâng cấp / cài đè an toàn từ bản V1.4.0 hoặc từ V1.3.5 / V1.3.6 / V1.3.7:
+  - Phiên bản V1.4.1 giữ nguyên 100% cấu trúc bảng SQLite, tương thích tuyệt đối
+    với mọi tệp CSDL (.db) đã tạo từ V1.3.5 / V1.3.6 / V1.3.7 / V1.4.0 mà không cần chuyển đổi.
+  - Bước chuẩn bị: Trước khi nâng cấp, khuyến nghị mở bản cũ vào "Hệ thống ->
+    Cấu hình hệ thống -> Khôi phục Dữ liệu -> Tab 2 (2. Từ tệp .ZIP)", bấm nút
+    "Bắt đầu Sao lưu (Zip)" cất ra ổ đĩa / USB để dự phòng, sau đó TẮT HOÀN TOÀN
+    ứng dụng cũ (bấm nút đỏ "Thoát ứng dụng" ở góc dưới cột trái) và GIỮ NGUYÊN
+    thư mục "data\" cùng "uploads\" hiện có.
+  - Với bản Setup: Chạy trực tiếp tệp "GPStudio Setup V1.4.1.EXE" cài đè vào
+    đúng thư mục cài đặt cũ (VD: D:\GIAPHA). Toàn bộ tệp CSDL (.db) gia phả,
+    sổ quỹ tài chính, tài khoản Admin và thư mục ảnh trong "data\" & "uploads\"
+    được giữ nguyên vẹn và mở thẳng khi khởi động!
+  - Với bản Portable: Sau khi tắt bản cũ, đặt tệp "GPStudio Portable V1.4.1.EXE"
+    vào đúng thư mục đang chứa thư mục "data\" & "uploads\" của bản Portable cũ
+    rồi mở tệp V1.4.1 (chỉ xóa tệp .EXE phiên bản cũ sau khi đã mở kiểm tra bản
+    V1.4.1 hoạt động ổn định).
+
+
+================================================================================
+PHẦN 3: HƯỚNG DẪN CHỌN TRÊN CỬA SỔ KHỞI ĐẦU 3D ("TẠO CSDL MỚI" VS "DÙNG THỬ DEMO")
+================================================================================
+Khi mở phần mềm trên thư mục mới chưa có dữ liệu ("data\" trống), Gia Phả Studio
+V1.4.1 tuyệt đối KHÔNG tự động bung dữ liệu mẫu. Nếu trong "data\" đã có sẵn tệp
+.db gia phả hợp lệ (cả tên chuẩn GiaPha_*.db lẫn tên riêng), phần mềm sẽ mở
+thẳng CSDL của quý vị. Khi "data\" trống, màn hình sẽ hiện CỬA SỔ KHỞI ĐẦU 3D
+trang trọng trên nền chờ trung lập với 2 lựa chọn rõ ràng:
+
+1. LỰA CHỌN 1 — "TẠO CSDL MỚI" (Nút chính mặc định khi nhấn phím Enter):
+   - Dành cho quý vị lập gia phả chính thức cho dòng họ (hoặc hoàn tất khởi tạo
+     để vào khôi phục bản sao lưu cũ).
+   - Toàn bộ 3 bước thiết lập ban đầu (Cửa sổ Chào mừng 3D -> Bước 1/2 -> Bước
+     2/2) giữ cố định bảng màu xanh trầm hoàng gia viền vàng kim độ tương phản
+     cao, hiển thị gọn trong 1 khung hình (chỉ chuyển sang 4 giao diện màu chính
+     sau khi hoàn tất Bước 2/2):
+     + Màn hình Bước 1 / 2 — Thiết lập Bản quyền & Tài khoản Quản trị (4 mục):
+       1) Tên người cấp quyền (Username): dùng đối chiếu xác thực bản quyền.
+       2) Mã kích hoạt (Key – 15 ký tự): nhập tại 3 ô hoặc dán nhanh Ctrl+V.
+          (Nhắn Tên dòng họ / Username cho tác giả qua Zalo 0976.913.318 hoặc
+          Email nvphohd@gmail.com để nhận Key chính thức MIỄN PHÍ 100%).
+       3) Tên Quản trị: tài khoản đăng nhập quản trị CSDL cao nhất (VD: Admin,
+          Toctruong, Truongho... — bắt buộc VIẾT LIỀN KHÔNG DẤU, KHÔNG CHỨA
+          KHOẢNG TRẮNG; cấm dùng trùng với Tên người cấp quyền hoặc Tên dòng họ).
+       4) Mật khẩu quản trị & Xác nhận lại mật khẩu (tối thiểu 4 ký tự).
+     + Màn hình Bước 2 / 2 — Khai báo Thông tin dòng họ:
+       Hiển thị tĩnh Tên Quản trị đã thiết lập (nếu cần sửa Bước 1, bấm nút
+       "<- Quay lại" ở góc trên bên phải). Điền 4 trường bắt buộc: Tên dòng họ *,
+       Thôn/Khu phố *, Xã/Phường *, Tỉnh/Thành phố * (nếu có điền Quận/Huyện cũ
+       sẽ hiện thêm ô "7. Nay là (ghi địa danh mới) *"). Hệ thống tạo CSDL hoàn
+       toàn trắng sạch (0 thành viên), lập tài khoản theo đúng Tên Quản trị kèm
+       Mã Khôi phục (RCV-...) và TỰ ĐỘNG ĐĂNG NHẬP ngay phiên Quản trị -> bấm
+       "Thêm thành viên mới" (phần mềm tự chọn sẵn Chi = 0 và Đời = 1 cho Thủy
+       tổ đầu tiên) để lưu ngay Thủy tổ và mở khóa trọn bộ các sơ đồ Phả đồ và
+       phân hệ nâng cao! (Về sau có thể vào "Hệ thống -> Quản lý Tài khoản" để
+       phân quyền 3 cấp tài khoản đăng nhập: Tộc trưởng Cấp 1, Ban Biên tập Cấp 2
+       và Thủ quỹ Cấp 3; bà con mở phần mềm xem ngay ở chế độ Khách xem không
+       cần mật khẩu).
+
+2. LỰA CHỌN 2 — "DÙNG THỬ DEMO" (Nút phụ — Tham quan nhanh trên dữ liệu mẫu):
+   - Mở bộ dữ liệu mẫu "Dòng họ Lê Tiến" (207 thành viên, 7 Đời, 4 Chi, đầy đủ
+     Phả ký, Tộc ước, Sổ quỹ và Ảnh mẫu) để tham quan nhanh các tính năng mà
+     không ảnh hưởng tới dữ liệu thật.
+   - Thông tin dùng thử chuẩn của hệ thống được kích hoạt tự động khi bấm nút:
+     + Tài khoản (Username) : demo
+     + Mã kích hoạt (Key)   : ABCDE-ABCDE-ABCDE
+     + Mật khẩu             : Không yêu cầu (tự mở sẵn quyền Sân tập thử thêm,
+                              sửa, xóa từ Đời 2 trở xuống; khóa cố định Đời 1).
+   - Khi đang xem Demo, mép trên ứng dụng hiển thị thanh nhắc gọn kèm nút bấm
+     chuyển nhanh sang "Tạo CSDL mới", "Khôi phục Dữ liệu" hoặc "Khôi phục mẫu
+     gốc" bất kỳ lúc nào.
+
+
+================================================================================
+PHẦN 4: HƯỚNG DẪN KHÔI PHỤC DỮ LIỆU CŨ (SAO LƯU KHẨN CẤP & TỆP .ZIP)
+================================================================================
+Toàn bộ chức năng phục hồi và sao lưu dữ liệu trong V1.4.1 được gom tập trung,
+gọn gàng tại một nơi duy nhất:
+  "Hệ thống -> Cấu hình hệ thống -> Khôi phục Dữ liệu"
+
+* Nếu mở trên bản cài mới ("data\" đang trống) và muốn khôi phục bản sao lưu cũ:
+  1. Trên Cửa sổ Khởi đầu 3D, bấm chọn "Tạo CSDL mới".
+  2. Hoàn tất Bước 1 / 2 và Bước 2 / 2 để mở vào ứng dụng, sau đó vào ngay
+     "Hệ thống -> Cấu hình hệ thống -> Khôi phục Dữ liệu" để phục hồi trọn vẹn
+     dữ liệu từ sao lưu khẩn cấp hoặc tệp .ZIP.
+  (Hoặc nếu đang xem Demo hay đang mở CSDL thật, quý vị vào trực tiếp
+  "Hệ thống -> Cấu hình hệ thống -> Khôi phục Dữ liệu").
+
+* Tại tab "Khôi phục Dữ liệu", chọn 1 trong 2 thẻ Tab 3D rõ ràng:
+  1. Tab 1 — "1. Từ sao lưu khẩn cấp (SaoLuu_GiaPha_AnToan)":
+     - Tự động quét thư mục bảo vệ độc lập "Documents\SaoLuu_GiaPha_AnToan\"
+       (ưu tiên mốc sao lưu có thành viên lên đầu), hiển thị rõ Tên dòng họ,
+       tệp .db gốc, CSDL Tài chính, Tài khoản Admin và số lượng ảnh đi kèm.
+     - Bấm "Khôi phục từ Sao lưu khẩn cấp & Đăng nhập".
+  2. Tab 2 — "2. Từ tệp .ZIP" (Gồm Sao lưu dự phòng & Khôi phục từ tệp .ZIP):
+     - Khối "SAO LƯU DỰ PHÒNG (ZIP FILE)": Bấm "Bắt đầu Sao lưu (Zip)" để đóng
+       gói trọn bộ 2 tệp CSDL (Phả hệ + Tài chính), tài khoản Quản trị và thư
+       mục ảnh thành 1 tệp "Backup_GiaPha_*.zip" cất giữ an toàn ra USB.
+     - Khối "KHÔI PHỤC DỮ LIỆU TỪ FILE SAO LƯU (ZIP)": Bấm chọn gói sao lưu
+       "Backup_GiaPha_*.zip" từ USB hoặc ổ cứng, kiểm tra bảng đối chiếu toàn
+       vẹn và bấm xác nhận khôi phục.
+
+* Ngay khi hoàn tất khôi phục: Phần mềm tự động tắt chế độ Demo, đóng sạch kết
+  nối SQLite cũ, nạp chính xác tệp CSDL gia phả + CSDL tài chính + thư mục ảnh
+  vừa phục hồi và BẬT NGAY HỘP THOẠI ĐĂNG NHẬP trên chính dữ liệu dòng họ của
+  quý vị (dùng đúng tài khoản & mật khẩu Admin đã lưu trong bản sao lưu).
+
+
+================================================================================
+PHẦN 5: TỰ ĐỘNG PHÁT HIỆN & CÀI ĐẶT CẬP NHẬT PHIÊN BẢN MỚI + QUY TẮC AN TOÀN
+================================================================================
+1. Cơ chế tự động phát hiện & cài đặt cập nhật phiên bản mới thông minh:
+   - Khi máy tính không có Internet: Phần mềm chạy ngoại tuyến 100% và im lặng
+     tuyệt đối, không báo lỗi mạng.
+   - Khi máy tính có Internet: Sau khi khởi động ổn định 3 giây (tối đa 1 lần /
+     12 giờ), ứng dụng kiểm tra ngầm bản mới trên kho phát hành chính thức. Nếu
+     có bản mới, thanh thông báo nhỏ gọn sẽ hiện dưới thanh tiêu đề nhắc quý vị
+     sao lưu .ZIP trước khi nâng cấp.
+   - Khi quý vị bấm "Đồng ý cập nhật" (hoặc chủ động mở mục "About -> Kiểm tra
+     cập nhật"): Phần mềm tự động nhận diện đúng gói "Setup" hoặc "Portable"
+     đang dùng, tải trực tiếp và cài đặt khép kín 1 chạm, tự đóng an toàn CSDL
+     và mở lại phiên bản mới mà giữ nguyên 100% dữ liệu gia phả.
+
+2. Ba thói quen vàng bảo vệ gia phả dòng họ:
+   - Nhấn phím [F1] bất cứ lúc nào để mở Sổ tay Hướng dẫn Sử dụng theo đúng màn
+     hình đang đứng (hỗ trợ xuất Sổ tay ra PDF khổ A4 để in đóng quyển).
+   - Lưu giữ cẩn thận Mã Khôi Phục Khẩn Cấp (RCV-...) và định kỳ tải gói sao lưu
+     trọn gói (.ZIP) tại "Hệ thống -> Cấu hình hệ thống -> Khôi phục Dữ liệu"
+     chép ra USB hoặc Google Drive cá nhân.
+   - Luôn bấm nút "Thoát ứng dụng" màu đỏ ở góc dưới cột trái khi làm việc xong
+     để phần mềm chốt lưu trọn vẹn cơ sở dữ liệu trước khi tắt máy.
+
+
+================================================================================
+THÔNG TIN TÁC GIẢ & KÊNH HỖ TRỢ CỘNG ĐỒNG
+--------------------------------------------------------------------------------
+  Phần mềm   : Gia Phả Studio (GPStudio V1.4.1) - Chia sẻ miễn phí cộng đồng
+  Bản quyền  : Bản quyền © 2026 Nguyễn Văn Phơ
+  Tác giả    : Nguyễn Văn Phơ
+  Zalo / ĐT  : 0976.913.318
+  Email      : nvphohd@gmail.com
+  Trang chủ  : https://github.com/nvphohd-source/GiaPha-Studio-Release
+  Trang tải  : https://github.com/nvphohd-source/GiaPha-Studio-Release/releases/latest
+  Báo lỗi    : https://github.com/nvphohd-source/GiaPha-Studio-Release/issues
+
+Kính chúc các bác, các anh chị sức khỏe và lưu giữ trọn vẹn gia phả dòng họ
+cho muôn đời con cháu!
+================================================================================
