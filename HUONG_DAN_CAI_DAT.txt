@@ -1,5 +1,5 @@
 ================================================================================
-              GIA PHẢ STUDIO (GPStudio V1.4.1) - PHẦN MỀM QUẢN LÝ DÒNG HỌ
+              GIA PHẢ STUDIO (GPStudio V1.4.2) - PHẦN MỀM QUẢN LÝ DÒNG HỌ
             HƯỚNG DẪN CÀI ĐẶT, KHỞI ĐẦU, KHÔI PHỤC & CẬP NHẬT PHIÊN BẢN MỚI
 ================================================================================
 
@@ -7,7 +7,7 @@ LỜI NGỎ TỪ TÁC GIẢ
 --------------------------------------------------------------------------------
 Kính chào các bác, các anh chị và quý dòng họ,
 
-"Gia Phả Studio V1.4.1" (phát hành ngày 20/12/2026) là phần mềm quản lý gia phả
+"Gia Phả Studio V1.4.2" (phát hành ngày 21/12/2026) là phần mềm quản lý gia phả
 điện tử toàn diện dành cho máy tính Windows (10 / 11 - 64-bit), tích hợp đầy đủ
 các nghiệp vụ: quản lý phả hệ đa thế hệ, vẽ 4 chế độ phả đồ Vector in sách và
 treo Từ đường, tự động biên soạn tiểu sử - phả ký - tộc ước, quản lý tài chính -
@@ -23,6 +23,42 @@ Cam kết về an toàn & quyền riêng tư:
   * Toàn bộ dữ liệu gia phả, ảnh chân dung, sổ sách tài chính đều lưu cục bộ
     trên ổ cứng của quý vị, KHÔNG gửi lên máy chủ bên ngoài, KHÔNG thu thập
     thông tin cá nhân và KHÔNG chứa mã độc.
+
+
+================================================================================
+ĐIỂM MỚI Ở PHIÊN BẢN V1.4.2 (21/12/2026)
+================================================================================
+1. Xử lý dứt điểm cảnh báo Windows Firewall trên Windows 11:
+   - Khóa cứng máy chủ nội bộ chỉ lắng nghe trên địa chỉ loopback 127.0.0.1
+     (không mở cổng ra mạng Wi-Fi/LAN công cộng hay riêng tư).
+   - Bổ sung cờ tắt dịch vụ khám phá mạng nền (Cast/mDNS) của Chromium.
+
+2. Làm sạch bộ cài đặt & giảm báo động giả Windows Defender / AV:
+   - Gỡ bỏ hoàn toàn tệp phụ không ký số elevate.exe, bỏ lệnh icacls /T đệ quy
+     trong bộ cài NSIS và rút gọn siêu dữ liệu tệp thực thi PE.
+   - Bỏ hoàn toàn cơ chế thả script tạm trung gian khi cập nhật 1 chạm: bản
+     Setup gọi trực tiếp bộ cài NSIS tiếng Việt chuẩn (--updated), bản Portable
+     khởi chạy trực tiếp phiên bản mới và tự dọn tệp cũ an toàn.
+   - Dọn sạch các thư viện không còn sử dụng (better-sqlite3, @types thừa).
+
+3. Đóng gói tích hợp phông chữ 100% Offline (.woff2):
+   - Nhúng sẵn 5 họ phông (Roboto Condensed, Roboto, Playfair Display,
+     Merriweather, Noto Serif — tập ký tự vietnamese + latin) trực tiếp vào
+     bộ cài.
+   - Gỡ bỏ hoàn toàn mọi kết nối tới Google Fonts, đảm bảo hiển thị tiếng Việt
+     đồng nhất trên mọi máy tính không cần Internet.
+
+4. Hoàn thiện giao diện & CSDL mẫu Demo Dòng họ Lê Tiến:
+   - Cửa sổ "Giới thiệu phần mềm" mở nổi trên cùng ngay từ màn hình thiết lập
+     Bước 1/2 & Bước 2/2 mà không làm mất dữ liệu đang nhập dở.
+   - Sơ đồ phẳng bổ sung dây nối SVG động & chế độ Tiêu điểm (Spotlight) khi
+     bấm nút "⌄ N con" (bấm lại, bấm vùng trống hoặc nhấn Esc để thu gọn).
+   - Khóa cứng tương phản nút "✕ Thoát" (nền đỏ đậm #B91C1C, chữ trắng) trên
+     toàn bộ 11 khung xem trước/in ấn ở đủ 4 giao diện UI.
+   - Nhập CSDL mẫu Dòng họ Lê Tiến mới kèm bộ ảnh Avatar & Sự kiện nén nhẹ
+     Offline (giảm 95% dung lượng, 0 vỡ ảnh), rút gọn 109 tên 4 chữ → 3 chữ và
+     tái tạo trọn bộ 207 tiểu sử, 10 chương Phả ký & 15 mục Tộc ước; sửa lỗi
+     thống kê học vị nhận nhầm họ tên riêng chứa "Tiến Sỹ/Tiến Sĩ".
 
 
 ================================================================================
@@ -115,7 +151,7 @@ Cam kết về an toàn & quyền riêng tư:
 4. Quy tắc Đóng sách Chuẩn Xuất Bản 2 Mặt (Bìa + Mục lục La Mã i, ii…) & Chân trang 1 Dòng:
    - Thống nhất chân trang 1 dòng duy nhất trên 100% bản in, PDF và Word (.docx)
      (trừ Trang bìa và các trang trắng lót mặt sau): cận trái "Tạo bởi Gia Phả
-     Studio V1.4.1" (7,5pt xám đậm), cận phải "<Tiêu đề chuẩn>  |  Trang <X>"
+     Studio V1.4.2" (9pt mực đen đậm), cận phải "<Tiêu đề chuẩn>  |  Trang <X>"
      (tiêu đề 7,5pt, riêng số trang <X> cỡ 9pt in đậm — số La Mã thường i, ii…
      cho khối Mục lục và số Ả Rập 1, 2… cho Nội dung chính, kẻ ngang mảnh phía
      trên, chống xuống 2 dòng).
@@ -184,17 +220,17 @@ Cam kết về an toàn & quyền riêng tư:
 ================================================================================
 PHẦN 1: PHÂN BIỆT 2 BỘ TẢI VỀ (BẢN CÀI ĐẶT SETUP & BẢN CHẠY NGAY PORTABLE)
 ================================================================================
-Khi tải phần mềm Gia Phả Studio V1.4.1 từ trang phát hành chính thức, quý vị
+Khi tải phần mềm Gia Phả Studio V1.4.2 từ trang phát hành chính thức, quý vị
 có thể chọn một trong hai bộ tệp sau (tính năng và định dạng dữ liệu giống hệt
 nhau 100%):
 
-1. Bản Cài đặt (GPStudio Setup V1.4.1.EXE):
+1. Bản Cài đặt (GPStudio Setup V1.4.2.EXE):
    - Cài đặt cố định vào máy tính Windows (mặc định khuyên dùng ổ D:\GIAPHA),
      tự động tạo biểu tượng lối tắt ngoài màn hình Desktop và trong Start Menu.
    - Phù hợp khi sử dụng lâu dài trên máy tính cá nhân hoặc máy tính đặt tại
      Nhà thờ họ.
 
-2. Bản Chạy ngay không cần cài (GPStudio Portable V1.4.1.EXE):
+2. Bản Chạy ngay không cần cài (GPStudio Portable V1.4.2.EXE):
    - Không cần cài đặt vào hệ thống Windows; chỉ cần đặt trong một thư mục
      riêng trên ổ đĩa (VD: D:\GiaPhaStudio\) hoặc chép vào USB mang đi họp họ.
    - Toàn bộ cơ sở dữ liệu ("data\"), ảnh tư liệu ("uploads\") và gói sao lưu
@@ -202,13 +238,13 @@ nhau 100%):
      tự động thêm một lớp tại thư mục sao lưu khẩn cấp
      "Documents\SaoLuu_GiaPha_AnToan\".
 
-3. Kiểm tra toàn vẹn SHA-256 chính thức (V1.4.1 - 20/12/2026):
+3. Kiểm tra toàn vẹn SHA-256 chính thức (V1.4.2 - 21/12/2026):
    - Toàn bộ dung lượng và mã băm SHA-256 chính thức của 2 bộ cài .EXE và gói mã
-     nguồn dự phòng GiaPhaStudio_V1.4.1_Source*.zip được công bố trong tệp
-     "SHA256SUMS_V1.4.1.txt" và trang GitHub Releases chính thức.
+     nguồn dự phòng GiaPhaStudio_V1.4.2_Source*.zip được công bố trong tệp
+     "SHA256SUMS_V1.4.2.txt" và trang GitHub Releases chính thức.
    * Kiểm tra nhanh trên Windows PowerShell:
-     Get-FileHash ".\GPStudio Setup V1.4.1.EXE" -Algorithm SHA256
-     Get-FileHash ".\GPStudio Portable V1.4.1.EXE" -Algorithm SHA256
+     Get-FileHash ".\GPStudio Setup V1.4.2.EXE" -Algorithm SHA256
+     Get-FileHash ".\GPStudio Portable V1.4.2.EXE" -Algorithm SHA256
 
 
 ================================================================================
@@ -248,32 +284,32 @@ BƯỚC 4: HOÀN TẤT CÀI ĐẶT MỚI HOẶC NÂNG CẤP TỪ BẢN CŨ
 * Cài đặt mới lần đầu:
   - Với bản Setup: Giữ nguyên đường dẫn mặc định D:\GIAPHA (tránh ổ C:\ để khi
     cài lại Windows không ảnh hưởng dữ liệu) -> bấm Next -> Install -> Finish.
-  - Với bản Portable: Đặt "GPStudio Portable V1.4.1.EXE" trong thư mục riêng
+  - Với bản Portable: Đặt "GPStudio Portable V1.4.2.EXE" trong thư mục riêng
     (VD: D:\GiaPhaStudio\) và nhấp đúp mở lên dùng ngay.
 
-* Nâng cấp / cài đè an toàn từ bản V1.4.0 hoặc từ V1.3.5 / V1.3.6 / V1.3.7:
-  - Phiên bản V1.4.1 giữ nguyên 100% cấu trúc bảng SQLite, tương thích tuyệt đối
-    với mọi tệp CSDL (.db) đã tạo từ V1.3.5 / V1.3.6 / V1.3.7 / V1.4.0 mà không cần chuyển đổi.
+* Nâng cấp / cài đè an toàn từ bản V1.4.1 / V1.4.0 hoặc từ V1.3.5 / V1.3.6 / V1.3.7:
+  - Phiên bản V1.4.2 giữ nguyên 100% cấu trúc bảng SQLite, tương thích tuyệt đối
+    với mọi tệp CSDL (.db) đã tạo từ V1.3.5 / V1.3.6 / V1.3.7 / V1.4.0 / V1.4.1 mà không cần chuyển đổi.
   - Bước chuẩn bị: Trước khi nâng cấp, khuyến nghị mở bản cũ vào "Hệ thống ->
     Cấu hình hệ thống -> Khôi phục Dữ liệu -> Tab 2 (2. Từ tệp .ZIP)", bấm nút
     "Bắt đầu Sao lưu (Zip)" cất ra ổ đĩa / USB để dự phòng, sau đó TẮT HOÀN TOÀN
     ứng dụng cũ (bấm nút đỏ "Thoát ứng dụng" ở góc dưới cột trái) và GIỮ NGUYÊN
     thư mục "data\" cùng "uploads\" hiện có.
-  - Với bản Setup: Chạy trực tiếp tệp "GPStudio Setup V1.4.1.EXE" cài đè vào
+  - Với bản Setup: Chạy trực tiếp tệp "GPStudio Setup V1.4.2.EXE" cài đè vào
     đúng thư mục cài đặt cũ (VD: D:\GIAPHA). Toàn bộ tệp CSDL (.db) gia phả,
     sổ quỹ tài chính, tài khoản Admin và thư mục ảnh trong "data\" & "uploads\"
     được giữ nguyên vẹn và mở thẳng khi khởi động!
-  - Với bản Portable: Sau khi tắt bản cũ, đặt tệp "GPStudio Portable V1.4.1.EXE"
+  - Với bản Portable: Sau khi tắt bản cũ, đặt tệp "GPStudio Portable V1.4.2.EXE"
     vào đúng thư mục đang chứa thư mục "data\" & "uploads\" của bản Portable cũ
-    rồi mở tệp V1.4.1 (chỉ xóa tệp .EXE phiên bản cũ sau khi đã mở kiểm tra bản
-    V1.4.1 hoạt động ổn định).
+    rồi mở tệp V1.4.2 (chỉ xóa tệp .EXE phiên bản cũ sau khi đã mở kiểm tra bản
+    V1.4.2 hoạt động ổn định).
 
 
 ================================================================================
 PHẦN 3: HƯỚNG DẪN CHỌN TRÊN CỬA SỔ KHỞI ĐẦU 3D ("TẠO CSDL MỚI" VS "DÙNG THỬ DEMO")
 ================================================================================
 Khi mở phần mềm trên thư mục mới chưa có dữ liệu ("data\" trống), Gia Phả Studio
-V1.4.1 tuyệt đối KHÔNG tự động bung dữ liệu mẫu. Nếu trong "data\" đã có sẵn tệp
+V1.4.2 tuyệt đối KHÔNG tự động bung dữ liệu mẫu. Nếu trong "data\" đã có sẵn tệp
 .db gia phả hợp lệ (cả tên chuẩn GiaPha_*.db lẫn tên riêng), phần mềm sẽ mở
 thẳng CSDL của quý vị. Khi "data\" trống, màn hình sẽ hiện CỬA SỔ KHỞI ĐẦU 3D
 trang trọng trên nền chờ trung lập với 2 lựa chọn rõ ràng:
@@ -325,7 +361,7 @@ trang trọng trên nền chờ trung lập với 2 lựa chọn rõ ràng:
 ================================================================================
 PHẦN 4: HƯỚNG DẪN KHÔI PHỤC DỮ LIỆU CŨ (SAO LƯU KHẨN CẤP & TỆP .ZIP)
 ================================================================================
-Toàn bộ chức năng phục hồi và sao lưu dữ liệu trong V1.4.1 được gom tập trung,
+Toàn bộ chức năng phục hồi và sao lưu dữ liệu trong V1.4.2 được gom tập trung,
 gọn gàng tại một nơi duy nhất:
   "Hệ thống -> Cấu hình hệ thống -> Khôi phục Dữ liệu"
 
@@ -385,7 +421,7 @@ PHẦN 5: TỰ ĐỘNG PHÁT HIỆN & CÀI ĐẶT CẬP NHẬT PHIÊN BẢN MỚ
 ================================================================================
 THÔNG TIN TÁC GIẢ & KÊNH HỖ TRỢ CỘNG ĐỒNG
 --------------------------------------------------------------------------------
-  Phần mềm   : Gia Phả Studio (GPStudio V1.4.1) - Chia sẻ miễn phí cộng đồng
+  Phần mềm   : Gia Phả Studio (GPStudio V1.4.2) - Chia sẻ miễn phí cộng đồng
   Bản quyền  : Bản quyền © 2026 Nguyễn Văn Phơ
   Tác giả    : Nguyễn Văn Phơ
   Zalo / ĐT  : 0976.913.318
