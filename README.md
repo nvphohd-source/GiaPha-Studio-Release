@@ -1,10 +1,10 @@
-# 🏮 Gia Phả Studio — V1.4.3
+# 🏮 Gia Phả Studio — V1.5.0
 
 **Phần mềm số hóa, lưu giữ và xuất bản Gia Phả toàn diện dành cho các dòng họ Việt Nam**  
 *“Cây có cội, nước có nguồn” — 100% Offline • Bảo mật cục bộ • Miễn phí vĩnh viễn vì cộng đồng*
 
-![Phiên bản V1.4.3](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-V1.4.3-b45309?style=flat-square)
-![Ngày phát hành 22/12/2026](https://img.shields.io/badge/Ph%C3%A1t_h%C3%A0nh-22%2F12%2F2026-1e3a8a?style=flat-square)
+![Phiên bản V1.5.0](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-V1.5.0-b45309?style=flat-square)
+![Ngày phát hành 24/12/2026](https://img.shields.io/badge/Ph%C3%A1t_h%C3%A0nh-24%2F12%2F2026-1e3a8a?style=flat-square)
 ![Nền tảng Windows 10/11 64-bit](https://img.shields.io/badge/N%E1%BB%81n_t%E1%BA%A3ng-Windows_10%2F11_64--bit-0f766e?style=flat-square)
 ![Chế độ 100% Offline](https://img.shields.io/badge/V%E1%BA%ADn_h%C3%A0nh-100%25_Offline-15803d?style=flat-square)
 ![Miễn phí vì cộng đồng](https://img.shields.io/badge/Gi%E1%BA%A5y_ph%C3%A9p-Mi%E1%BB%85n_ph%C3%AD_v%C4%A9nh_vi%E1%BB%85n-9a3412?style=flat-square)
@@ -18,9 +18,17 @@ Trong mỗi dòng họ Việt Nam, cuốn gia phả không chỉ là danh sách 
 
 **Gia Phả Studio** được xây dựng với mong muốn mang đến một công cụ **chuyên sâu, chuẩn mực văn hóa Việt, dễ sử dụng ngay cả với người lớn tuổi**, chạy hoàn toàn độc lập trên máy tính cá nhân mà không phụ thuộc vào dịch vụ đám mây hay mất bất kỳ chi phí duy trì nào. Mọi dữ liệu thiêng liêng của dòng họ đều nằm trọn trong quyền làm chủ của chính dòng họ mình.
 
-👉 **Tải bản phát hành chính thức tại:** [**GitHub Releases — Gia Phả Studio V1.4.3**](https://github.com/nvphohd-source/GiaPha-Studio-Release/releases/latest)
+👉 **Tải bản phát hành chính thức tại:** [**GitHub Releases — Gia Phả Studio V1.5.0**](https://github.com/nvphohd-source/GiaPha-Studio-Release/releases/latest)
 
 ---
+
+## ✨ Điểm mới ở phiên bản V1.5.0 (`24/12/2026`)
+*Thư viện Văn khấn 55 bài, Tối ưu Cúng sao giải hạn & Nhập liệu thông minh*
+
+1. **Thư viện Văn khấn cổ truyền (7 nhóm – 55 bài – 165 phiên bản):** Tích hợp 100% Offline với 3 phiên bản mỗi bài (*Cổ truyền / Phổ thông / Ngắn gọn*), tự điền Âm lịch, Can Chi, Đương Niên Hành Khiển & thông tin Gia phả, kèm gợi ý sửa biện lễ vật – nghi lễ, lưu bản tùy chỉnh an toàn vào sao lưu ZIP và xuất PDF/Word.
+2. **Tái cấu trúc phân hệ Cúng sao giải hạn:** Chuyên biệt hóa theo 9 ngôi Sao Cửu Diệu, bổ sung sơ đồ xếp đèn/nến trực quan, bảng thông số màu bài vị – giờ hướng cúng và nút nối 1 chạm từ màn tra cứu sao hạn sang lập lễ.
+3. **Tìm kiếm nhanh quan hệ gia đình:** Nâng cấp 4 ô chọn *Bố/Mẹ/Dẫn ngoại/Nghĩa phụ* và *Vợ/Chồng* trong cửa sổ Thêm/Sửa thành viên sang danh sách 1 dòng gọn gàng, gõ lọc tức thì có dấu/không dấu theo họ tên, đời thứ hoặc năm sinh.
+4. **Hoàn thiện giao diện 3D, xuất Word chuẩn & Sổ tay F1:** Đồng bộ ô nhập và nút nổi khối 3D tương phản rõ trên cả 4 giao diện UI, xử lý triệt để lỗi giãn chữ ngắt dòng mềm (`^l`) khi xuất Word (`.docx`) và bổ sung *Chương 15 Sổ tay F1*.
 
 ## ✨ Điểm mới ở phiên bản V1.4.3 (`22/12/2026`)
 *Nâng cấp Phân quyền 4 cấp – Chuẩn hóa Lý số, In ấn & Giao diện*
@@ -76,29 +84,29 @@ Trong mỗi dòng họ Việt Nam, cuốn gia phả không chỉ là danh sách 
 
 ## 📥 Tải về, Nâng cấp An toàn & Kiểm tra Toàn vẹn (`SHA-256`)
 
-Cả hai hình thức phân phối dưới đây đều đầy đủ 100% tính năng và dùng chung định dạng cơ sở dữ liệu (toàn bộ mã kiểm tra của 2 tệp `.EXE`, tài liệu hướng dẫn và gói mã nguồn dự phòng `GiaPhaStudio_V1.4.3_Source.zip` được đính kèm trong tệp `SHA256SUMS_V1.4.3.txt`):
+Cả hai hình thức phân phối dưới đây đều đầy đủ 100% tính năng và dùng chung định dạng cơ sở dữ liệu (toàn bộ mã kiểm tra của 2 tệp `.EXE`, tài liệu hướng dẫn và gói mã nguồn dự phòng `GiaPhaStudio_V1.5.0_Source.zip` được đính kèm trong tệp `SHA256SUMS_V1.5.0.txt`):
 
 | Hình thức phân phối | Tệp phát hành | Dung lượng | Khuyên dùng cho | Mã kiểm tra `SHA-256` |
 | :--- | :--- | :---: | :--- | :--- |
-| **Bản Cài đặt (Setup)** | `GPStudio Setup V1.4.3.EXE`<br>*(GitHub Assets: `GPStudio.Setup.V1.4.3.EXE`)* | **`79.48 MB`**<br>*(`83,344,439` bytes)* | Máy tính cá nhân / Nhà thờ họ dùng lâu dài (tạo lối tắt Desktop & Start Menu, tự cứu hộ dữ liệu khi gỡ, cập nhật 1 chạm) | `777FB781A4726EE6426B27D6E2ED8806BD2EC7E40743855B735B874D117D66E3` |
-| **Bản Di động (Portable)** | `GPStudio Portable V1.4.3.EXE`<br>*(GitHub Assets: `GPStudio.Portable.V1.4.3.EXE`)* | **`79.03 MB`**<br>*(`82,867,733` bytes)* | Chạy ngay không cần cài đặt, tiện đặt trong thư mục riêng hoặc chép thẳng vào USB mang đi họp họ (dữ liệu nằm gọn cạnh tệp `.EXE`) | `3C21EB98D080E009638B7CEC0D67620E2F43A6F1578F433E44888321CBD99827` |
-| **Tài liệu Hướng dẫn** | `HUONG_DAN_CAI_DAT.txt` | **`34.21 KB`**<br>*(`35,028` bytes)* | Hướng dẫn cài đặt mới, nâng cấp / cài đè an toàn từ V1.3.5–V1.4.2 lên V1.4.3, kiểm tra mã `SHA-256` và khôi phục dữ liệu 2 nguồn | `6012A4003E3D01BC34E8DBFB7EC8017B910F6A4D82C9849836D6EC61D8800F15` |
-| **Mã nguồn sạch (Source)** | `GiaPhaStudio_V1.4.3_Source.zip` | **`7.01 MB`**<br>*(`7,350,145` bytes)* | Lưu trữ dự phòng & kiểm chứng mã nguồn sạch (đã loại trừ `node_modules/`, `dist/`, `data/`, `.git/`, `.exe`, `.db*`, `.lic`, `.enc`) | `925942A2EB44B5F65E7A2C123A6CE5F9CA0D34F271005E07FB0887F04453BF70` |
+| **Bản Cài đặt (Setup)** | `GPStudio Setup V1.5.0.EXE`<br>*(GitHub Assets: `GPStudio.Setup.V1.5.0.EXE`)* | **`79.57 MB`**<br>*(`83,438,635` bytes)* | Máy tính cá nhân / Nhà thờ họ dùng lâu dài (tạo lối tắt Desktop & Start Menu, tự cứu hộ dữ liệu khi gỡ, cập nhật 1 chạm) | `6C95B4B004A9C3FE8F118E6025BAE8421362EAA91DF1E85EFC0FE9DF6801B082` |
+| **Bản Di động (Portable)** | `GPStudio Portable V1.5.0.EXE`<br>*(GitHub Assets: `GPStudio.Portable.V1.5.0.EXE`)* | **`79.12 MB`**<br>*(`82,961,925` bytes)* | Chạy ngay không cần cài đặt, tiện đặt trong thư mục riêng hoặc chép thẳng vào USB mang đi họp họ (dữ liệu nằm gọn cạnh tệp `.EXE`) | `A642E1BFE263809D9839D20C6528C568BA25150416B739658CDC972389978DB2` |
+| **Tài liệu Hướng dẫn** | `HUONG_DAN_CAI_DAT.txt` | **`35.78 KB`**<br>*(`36,643` bytes)* | Hướng dẫn cài đặt mới, nâng cấp / cài đè an toàn từ V1.3.5–V1.4.3 lên V1.5.0, kiểm tra mã `SHA-256` và khôi phục dữ liệu 2 nguồn | `659123D4F0DD3134E3B5B13222F6E20529BB49E10FD7D704452F4EF06699FADF` |
+| **Mã nguồn sạch (Source)** | `GiaPhaStudio_V1.5.0_Source.zip` | **`7.06 MB`**<br>*(`7,406,521` bytes)* | Lưu trữ dự phòng & kiểm chứng mã nguồn sạch (đã loại trừ `node_modules/`, `dist/`, `data/`, `.git/`, `.exe`, `.db*`, `.lic`, `.enc`) | `AC0A00E7919CF5EF81D367E44B0987D53CCF353BEB060DB33D259C0EE955B3A3` |
 
-> **Hướng dẫn nâng cấp / cài đè an toàn từ bản V1.3.5 / V1.3.6 / V1.3.7 / V1.4.0 / V1.4.1 / V1.4.2 (Tương thích ngược 100%):**
-> - Phiên bản **V1.4.3** giữ nguyên 100% cấu trúc dữ liệu cũ và chỉ bổ sung an toàn cột phân quyền tùy chỉnh (`ALTER TABLE ... ADD COLUMN permissions_json`), tương thích tuyệt đối với mọi tệp `.db` đã tạo từ **V1.3.5–V1.4.2** mà không làm mất hay thay đổi dữ liệu.
+> **Hướng dẫn nâng cấp / cài đè an toàn từ bản V1.3.5 / V1.3.6 / V1.3.7 / V1.4.0 / V1.4.1 / V1.4.2 / V1.4.3 (Tương thích ngược 100%):**
+> - Phiên bản **V1.5.0** giữ nguyên 100% cấu trúc dữ liệu cũ, tương thích tuyệt đối với mọi tệp `.db` đã tạo từ **V1.3.5–V1.4.3** mà không làm mất hay thay đổi dữ liệu.
 > - Trước khi nâng cấp: khuyến nghị xuất 1 bản sao lưu dự phòng `.ZIP` tại *Hệ thống → Cấu hình hệ thống → Khôi phục Dữ liệu → Tab 2 (Từ tệp .ZIP)*, **tắt hoàn toàn ứng dụng cũ** (bấm nút đỏ *Thoát ứng dụng* ở đáy cột trái) và **giữ nguyên thư mục `data\`** (cùng `uploads\`).
-> - Với bản **Setup**: chạy `GPStudio Setup V1.4.3.EXE` cài đè vào đúng thư mục cài đặt cũ (VD: `D:\GIAPHA`). Với bản **Portable**: đặt `GPStudio Portable V1.4.3.EXE` vào đúng thư mục đang chứa `data\` & `uploads\` của bản cũ rồi mở tệp mới.
+> - Với bản **Setup**: chạy `GPStudio Setup V1.5.0.EXE` cài đè vào đúng thư mục cài đặt cũ (VD: `D:\GIAPHA`). Với bản **Portable**: đặt `GPStudio Portable V1.5.0.EXE` vào đúng thư mục đang chứa `data\` & `uploads\` của bản cũ rồi mở tệp mới.
 >
 > **Kiểm tra nhanh mã toàn vẹn `SHA-256` trên Windows PowerShell:**
 >
->     Get-FileHash ".\GPStudio Setup V1.4.3.EXE" -Algorithm SHA256
->     Get-FileHash ".\GPStudio Portable V1.4.3.EXE" -Algorithm SHA256
->     Get-FileHash ".\GiaPhaStudio_V1.4.3_Source.zip" -Algorithm SHA256
+>     Get-FileHash ".\GPStudio Setup V1.5.0.EXE" -Algorithm SHA256
+>     Get-FileHash ".\GPStudio Portable V1.5.0.EXE" -Algorithm SHA256
+>     Get-FileHash ".\GiaPhaStudio_V1.5.0_Source.zip" -Algorithm SHA256
 >     # (Nếu tải từ GitHub Assets tự đổi khoảng trắng thành dấu chấm):
->     Get-FileHash .\GPStudio.Setup.V1.4.3.EXE -Algorithm SHA256
->     Get-FileHash .\GPStudio.Portable.V1.4.3.EXE -Algorithm SHA256
->     # (Đối chiếu với tệp SHA256SUMS_V1.4.3.txt đi kèm bản phát hành)
+>     Get-FileHash .\GPStudio.Setup.V1.5.0.EXE -Algorithm SHA256
+>     Get-FileHash .\GPStudio.Portable.V1.5.0.EXE -Algorithm SHA256
+>     # (Đối chiếu với tệp SHA256SUMS_V1.5.0.txt đi kèm bản phát hành)
 >
 > **Lưu ý khi mở lần đầu trên Windows:** Vì phần mềm được phát hành miễn phí phi thương mại cho cộng đồng (chưa gắn chứng chỉ ký số thương mại trả phí hàng năm), Windows SmartScreen có thể hiển thị bảng cảnh báo xanh *"Windows protected your PC"*. Quý vị chỉ cần bấm **More info (Thông tin thêm)** → **Run anyway (Vẫn chạy)** để cài đặt hoặc khởi động bình thường.
 >
@@ -146,18 +154,19 @@ Cả hai hình thức phân phối dưới đây đều đầy đủ 100% tính 
 - **Bảo vệ Dữ liệu 2 Lớp (`SaoLuu_GiaPha_AnToan`):**
   - *Lớp 1 — Cứu hộ nóng khi gỡ cài đặt:* Trình gỡ tự động sao lưu toàn bộ CSDL và thư mục ảnh sang vùng an toàn ngoài thư mục cài đặt, tránh bị các phần mềm dọn rác bên thứ 3 xóa mất dữ liệu gia phả.
   - *Lớp 2 — Sao lưu khẩn cấp (`AutoBackup`) xoay vòng 5 bản & Trung tâm `Khôi phục Dữ liệu` 2 Tab:* Tự động sao lưu dự phòng 5 bản gần nhất vào `Documents\SaoLuu_GiaPha_AnToan\AutoBackup\`. Bất cứ khi nào cần phục hồi (từ CSDL mới trống, từ chế độ Demo hay từ CSDL đang mở), chỉ cần vào **`Hệ thống → Cấu hình hệ thống → Khôi phục Dữ liệu`** để chọn khôi phục từ *Sao lưu khẩn cấp* hoặc *Từ tệp .ZIP*, tự động đóng sạch kết nối cũ, cập nhật `activeDbPath` và chuyển ngay vào màn hình **Đăng nhập** trên chính dữ liệu vừa khôi phục.
-- **Thân thiện, dễ dùng cho mọi lứa tuổi:** Cung cấp **4 chế độ giao diện** (*Giấy dó cổ truyền, Sáng, Tối, Theo hệ thống*) tách bạch giữa màu giao diện phiên đang dùng và giao diện mặc định khi khởi động, **Trung tâm Cấu hình** thẻ 3D rõ nét kèm chú giải chi tiết và nhắc lưu tự động khi có thay đổi, **Sổ tay Hướng dẫn 14 chương theo ngữ cảnh (`F1`, gồm Chương 13 Cẩm nang In ấn & Đóng sách và Chương 14 Tài khoản & Phân quyền 4 cấp)** và cơ chế **Cập nhật 1 chạm** có hộp thông báo tiến trình tiếng Việt đồng bộ cho cả bản Setup và Portable.
+- **Thân thiện, dễ dùng cho mọi lứa tuổi:** Cung cấp **4 chế độ giao diện** (*Giấy dó cổ truyền, Sáng, Tối, Theo hệ thống*) tách bạch giữa màu giao diện phiên đang dùng và giao diện mặc định khi khởi động, **Trung tâm Cấu hình** thẻ 3D rõ nét kèm chú giải chi tiết và nhắc lưu tự động khi có thay đổi, **Sổ tay Hướng dẫn 15 chương theo ngữ cảnh (`F1`, gồm Chương 13 Cẩm nang In ấn & Đóng sách, Chương 14 Tài khoản & Phân quyền 4 cấp và Chương 15 Thư viện Văn khấn)** và cơ chế **Cập nhật 1 chạm** có hộp thông báo tiến trình tiếng Việt đồng bộ cho cả bản Setup và Portable.
 
 ---
 
-## 🧪 Chất lượng Kiểm định (`V1.4.3`)
+## 🧪 Chất lượng Kiểm định (`V1.5.0`)
 
-Trước khi phát hành chính thức, phiên bản **`V1.4.3`** đã vượt qua trọn vẹn **5/5 Cổng Kiểm toán Phát hành (`release:audit`)** và toàn bộ các giai đoạn kiểm thử hồi quy tự động trên dữ liệu giả lập Họ Trần Văn (`0` lỗi, giữ nguyên `SHA-256` của 100% tệp gốc trong `data/`).
+Trước khi phát hành chính thức, phiên bản **`V1.5.0`** đã vượt qua trọn vẹn **5/5 Cổng Kiểm toán Phát hành (`release:audit`)** và toàn bộ các giai đoạn kiểm thử hồi quy tự động trên dữ liệu giả lập Họ Trần Văn (`0` lỗi, giữ nguyên `SHA-256` của 100% tệp gốc trong `data/`).
 
 ---
 
 ## 📜 Lịch sử các phiên bản (Tóm tắt)
 
+- **`V1.5.0` (`24/12/2026`):** Thư viện Văn khấn 55 bài, Tối ưu Cúng sao giải hạn & Nhập liệu thông minh: tích hợp *Thư viện Văn khấn cổ truyền* (7 nhóm – 55 bài – 165 phiên bản, 100% Offline, tự điền Âm lịch/Can Chi/Hành Khiển/Gia phả, lưu bản riêng vào ZIP & xuất PDF/Word); tái cấu trúc *Cúng sao giải hạn* (9 sao Cửu Diệu, sơ đồ xếp đèn SVG, nối 1 chạm); nâng cấp 4 ô chọn *Bố/Mẹ/Vợ/Chồng* sang tìm kiếm nhanh 1 dòng; đồng bộ giao diện 3D 4 UI, sửa lỗi giãn chữ `^l` khi xuất Word (`.docx`) và bổ sung *Chương 15 Sổ tay F1*.
 - **`V1.4.3` (`22/12/2026`):** Nâng cấp Phân quyền 4 cấp – Chuẩn hóa Lý số, In ấn & Giao diện: thêm Cấp 4 (*Thành viên trong họ*), ô nhập lại mật khẩu lần 2, bảng tích tùy chỉnh quyền chi tiết, nút *Xóa hết nhật ký* (chỉ Admin) & *Chương 14 Sổ tay F1*; đưa *Lá Số Tử Vi* lên đầu, nút *Người ngoài (Nhập tay)* ra trước mặc định 3D 4 UI, gỡ tên dòng họ/địa chỉ khỏi bản in Lý số, đổi nhãn *Theo Ngọc Hạp Thông Thư* & gắn *Tài liệu tham khảo* đủ 8 phân hệ; xóa nút *Hướng dẫn in ấn* trùng ở thanh dưới, chuyển *Sơ đồ phẳng* xuống cuối nhóm *Phả đồ*, căn *Tôn chỉ* gọn 1 dòng & bỏ vùng miền lặp trong ngoặc ở tiêu đề *Tra cứu danh xưng*.
 
 - **`V1.4.2` (`21/12/2026`):** Tối ưu bảo mật Windows 11: xử lý dứt điểm cảnh báo Windows Firewall (khóa cứng loopback `127.0.0.1`, CORS nội bộ & tắt MediaRouter/Cast), làm sạch bộ cài (bỏ `elevate.exe`, bỏ `icacls /T`, rút gọn PE metadata, bỏ script `.vbs`/`.ps1` trung gian trong updater, gỡ cờ `-ExecutionPolicy Bypass` thừa & dọn dependency thừa) và đóng gói tích hợp phông chữ `.woff2` (`vietnamese` + `latin`) 100% Offline (gỡ bỏ hoàn toàn Google Fonts online).
